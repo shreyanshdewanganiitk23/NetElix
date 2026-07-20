@@ -1,0 +1,35 @@
+# NetElix submission — consolidated dependencies.
+# Install with: pip install -r requirements.txt
+#
+# Source: forecasting/models/requirements.txt (forecasting pipeline)
+#       + ai_layer/requirements.txt (AI Decision-Intelligence layer + UI)
+
+# --- Forecasting pipeline -----------------------------------------------
+xgboost>=2.0.0
+statsforecast>=1.7.0
+scikit-learn>=1.4.0
+matplotlib>=3.8.0
+seaborn>=0.13.0
+pandas>=2.1.0
+numpy>=1.26.0
+scipy>=1.12.0
+statsmodels>=0.14.0
+optuna>=3.5.0
+
+# --- AI Decision-Intelligence layer --------------------------------------
+openai>=1.40          # OpenAI-compatible client for Groq/Ollama/DeepSeek/OpenAI
+pydantic>=2.6         # structured-output contract + validation
+python-dotenv>=1.0    # load ai_layer/.env
+
+# Orchestrator upgrades to a StateGraph automatically when installed;
+# without it an identical sequential runner is used (no functional loss):
+langgraph>=0.2
+
+# --- Prototype UI ---------------------------------------------------------
+streamlit>=1.32        # bundles altair for charts
+
+# --- Optional (documented, not required to run the prototype) -----------
+# shap>=0.44           # SHAP explainability hook exists in ai_layer/explainability.py
+                       # but is not wired into the live pipeline; gain-based
+                       # feature importance is used instead. See
+                       # documents/technical_documentation.md section 30.11.

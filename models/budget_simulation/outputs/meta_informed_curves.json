@@ -1,0 +1,93 @@
+{
+  "status": "ok",
+  "horizon": "90d",
+  "meta_60d_fit": {
+    "method": "fitted",
+    "K": 10487.395478438933,
+    "spend_1x": 10153.0,
+    "r2": 0.9501039710273452,
+    "elasticity_1x": 0.5081005104477829
+  },
+  "curves": {
+    "google": {
+      "channel": "google",
+      "status": "ok",
+      "form": "hill_s1",
+      "method": "fitted",
+      "Vmax": 5443364.620576448,
+      "K": 772063.9883186022,
+      "r2": 0.9987626657806086,
+      "elasticity_1x": 0.8303450895054947,
+      "marginal_roi_1x": 4.86106438821182,
+      "spend_1x": 157747.0,
+      "rev_1x": 909066.0,
+      "observed_spend_range": [
+        78874.0,
+        315495.0
+      ],
+      "K_stderr": 90547.14548302561,
+      "K_at_bound": false
+    },
+    "meta_pooled": {
+      "channel": "meta",
+      "status": "ok",
+      "form": "hill_s1",
+      "method": "pooled",
+      "Vmax": 556983.583466984,
+      "K": 89448.55655264933,
+      "r2": -0.6479208160568564,
+      "elasticity_1x": 0.8303450895054947,
+      "marginal_roi_1x": 4.293251216503706,
+      "spend_1x": 18276.0,
+      "rev_1x": 94495.0,
+      "observed_spend_range": [
+        9138.0,
+        36552.0
+      ],
+      "pooled_from": "google",
+      "knee_ratio": 4.894318042933318,
+      "r2_pooled": -0.6479208160568564,
+      "r2_freefit": 0.7495535710202605,
+      "freefit_K_at_bound": true
+    },
+    "meta_informed": {
+      "channel": "meta",
+      "status": "ok",
+      "form": "hill_s1",
+      "method": "informed",
+      "source": "knee_ratio borrowed from 60d data-identified fit",
+      "K_60d": 10487.4,
+      "spend_1x_60d": 10153.0,
+      "knee_ratio_60d": 1.032936,
+      "Vmax": 192102.25,
+      "K": 18877.93,
+      "r2": NaN,
+      "elasticity_1x": 0.508101,
+      "marginal_roi_1x": 2.627104,
+      "spend_1x": 18276.0,
+      "rev_1x": 94495.0,
+      "observed_spend_range": [
+        9138.0,
+        36552.0
+      ],
+      "K_pooled_90d": 89448.56,
+      "K_informed_90d": 18877.93,
+      "elasticity_pooled": 0.830345,
+      "elasticity_informed": 0.508101
+    },
+    "bing": {
+      "channel": "bing",
+      "status": "ok",
+      "form": "linear",
+      "method": "linear_capped",
+      "slope_roas": 0.35309356903383116,
+      "spend_1x": 8749.0,
+      "rev_1x": 3089.0,
+      "spend_cap": 17499.0,
+      "observed_spend_range": [
+        4375.0,
+        17499.0
+      ]
+    }
+  }
+}

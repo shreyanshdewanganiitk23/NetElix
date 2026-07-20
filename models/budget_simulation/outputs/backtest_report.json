@@ -1,0 +1,54 @@
+{
+  "description": "Counterfactual backtest. Curves were fitted on data including the test window, so this measures allocation inefficiency within the model, not true generalisation error.",
+  "test_window": {
+    "start": "2026-03-08",
+    "end": "2026-06-05",
+    "days": 90
+  },
+  "total_budget": 184884.47,
+  "total_actual_canonical_revenue": 1069273.79,
+  "total_model_rev_at_actual_split": 1021555.4,
+  "total_model_rev_at_optimal_split": 1042678.91,
+  "missed_revenue_gap": 21123.51,
+  "missed_revenue_gap_pct": 2.0678,
+  "optimiser_success": true,
+  "optimiser_message": "Optimization terminated successfully",
+  "channels": [
+    {
+      "channel": "google",
+      "actual_spend": 157747.32,
+      "opt_spend": 167643.17,
+      "delta_spend": 9895.85,
+      "delta_spend_pct": 6.27,
+      "actual_canonical_revenue": 940329.66,
+      "model_rev_at_actual_spend": 923495.11,
+      "model_rev_at_opt_spend": 971092.87,
+      "curve_error_vs_canonical": -16834.55,
+      "curve_error_pct": -1.79
+    },
+    {
+      "channel": "meta",
+      "actual_spend": 18386.9,
+      "opt_spend": 12866.17,
+      "delta_spend": -5520.73,
+      "delta_spend_pct": -30.03,
+      "actual_canonical_revenue": 118229.54,
+      "model_rev_at_actual_spend": 94970.63,
+      "model_rev_at_opt_spend": 70041.21,
+      "curve_error_vs_canonical": -23258.91,
+      "curve_error_pct": -19.67
+    },
+    {
+      "channel": "bing",
+      "actual_spend": 8750.25,
+      "opt_spend": 4375.12,
+      "delta_spend": -4375.12,
+      "delta_spend_pct": -50.0,
+      "actual_canonical_revenue": 10714.59,
+      "model_rev_at_actual_spend": 3089.66,
+      "model_rev_at_opt_spend": 1544.83,
+      "curve_error_vs_canonical": -7624.93,
+      "curve_error_pct": -71.16
+    }
+  ]
+}

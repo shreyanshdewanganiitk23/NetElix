@@ -1,0 +1,172 @@
+{
+  "train_end": "2026-01-01",
+  "val_end": "2026-03-07",
+  "roll_window": 28,
+  "channels": {
+    "meta": {
+      "p25": 3.9031,
+      "p50": 6.2714,
+      "p75": 11.8605,
+      "current_regime": "LOW",
+      "current_roll_roas": 3.5653,
+      "weekly_regimes": [
+        {
+          "week_start": "2026-03-02",
+          "roll_roas": 6.3037,
+          "regime": "NORMAL"
+        },
+        {
+          "week_start": "2026-03-09",
+          "roll_roas": 7.3534,
+          "regime": "NORMAL"
+        },
+        {
+          "week_start": "2026-03-16",
+          "roll_roas": 7.5598,
+          "regime": "NORMAL"
+        },
+        {
+          "week_start": "2026-03-23",
+          "roll_roas": 7.2713,
+          "regime": "NORMAL"
+        },
+        {
+          "week_start": "2026-03-30",
+          "roll_roas": 7.3575,
+          "regime": "NORMAL"
+        },
+        {
+          "week_start": "2026-04-06",
+          "roll_roas": 7.6298,
+          "regime": "NORMAL"
+        },
+        {
+          "week_start": "2026-04-13",
+          "roll_roas": 7.7111,
+          "regime": "NORMAL"
+        },
+        {
+          "week_start": "2026-04-20",
+          "roll_roas": 7.9331,
+          "regime": "NORMAL"
+        },
+        {
+          "week_start": "2026-04-27",
+          "roll_roas": 6.7792,
+          "regime": "NORMAL"
+        },
+        {
+          "week_start": "2026-05-04",
+          "roll_roas": 5.7868,
+          "regime": "NORMAL"
+        },
+        {
+          "week_start": "2026-05-11",
+          "roll_roas": 4.9294,
+          "regime": "NORMAL"
+        },
+        {
+          "week_start": "2026-05-18",
+          "roll_roas": 5.2136,
+          "regime": "NORMAL"
+        },
+        {
+          "week_start": "2026-05-25",
+          "roll_roas": 4.8785,
+          "regime": "NORMAL"
+        },
+        {
+          "week_start": "2026-06-01",
+          "roll_roas": 3.4945,
+          "regime": "LOW"
+        }
+      ]
+    },
+    "google": {
+      "p25": 3.6292,
+      "p50": 4.7007,
+      "p75": 6.5212,
+      "current_regime": "NORMAL",
+      "current_roll_roas": 5.6695,
+      "weekly_regimes": [
+        {
+          "week_start": "2026-03-02",
+          "roll_roas": 4.6577,
+          "regime": "NORMAL"
+        },
+        {
+          "week_start": "2026-03-09",
+          "roll_roas": 5.6089,
+          "regime": "NORMAL"
+        },
+        {
+          "week_start": "2026-03-16",
+          "roll_roas": 6.8953,
+          "regime": "HIGH"
+        },
+        {
+          "week_start": "2026-03-23",
+          "roll_roas": 7.9194,
+          "regime": "HIGH"
+        },
+        {
+          "week_start": "2026-03-30",
+          "roll_roas": 7.0064,
+          "regime": "HIGH"
+        },
+        {
+          "week_start": "2026-04-06",
+          "roll_roas": 6.0632,
+          "regime": "NORMAL"
+        },
+        {
+          "week_start": "2026-04-13",
+          "roll_roas": 5.3998,
+          "regime": "NORMAL"
+        },
+        {
+          "week_start": "2026-04-20",
+          "roll_roas": 5.8685,
+          "regime": "NORMAL"
+        },
+        {
+          "week_start": "2026-04-27",
+          "roll_roas": 5.883,
+          "regime": "NORMAL"
+        },
+        {
+          "week_start": "2026-05-04",
+          "roll_roas": 5.4701,
+          "regime": "NORMAL"
+        },
+        {
+          "week_start": "2026-05-11",
+          "roll_roas": 5.679,
+          "regime": "NORMAL"
+        },
+        {
+          "week_start": "2026-05-18",
+          "roll_roas": 5.3187,
+          "regime": "NORMAL"
+        },
+        {
+          "week_start": "2026-05-25",
+          "roll_roas": 5.2773,
+          "regime": "NORMAL"
+        },
+        {
+          "week_start": "2026-06-01",
+          "roll_roas": 5.3577,
+          "regime": "NORMAL"
+        }
+      ]
+    }
+  },
+  "allocation_guidance": {
+    "meta_regime": "LOW",
+    "recommendation": "STANDARD",
+    "standard_source": "/nuvodata/User_data/neeraj/NetElix/NetElix/models/budget_simulation/outputs/allocation_max_response.json",
+    "regime_adjusted_source": "/nuvodata/User_data/neeraj/NetElix/NetElix/models/budget_simulation/outputs/meta_informed_allocation.json",
+    "regime_note": "meta_informed (standard/pooled \u2014 same as standard)"
+  }
+}

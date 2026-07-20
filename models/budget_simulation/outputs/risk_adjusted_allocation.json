@@ -1,0 +1,163 @@
+{
+  "description": "Risk-adjusted SLSQP allocation sweep over lambda (risk-aversion parameter)",
+  "horizon": "90d",
+  "budget": 184772.0,
+  "lambda_values": [
+    0.0,
+    0.5,
+    1.0,
+    2.0
+  ],
+  "standard_total_rev": 1042146.0,
+  "rel_bands": {
+    "google": 0.251,
+    "meta": 0.267,
+    "bing": 0.0
+  },
+  "results": [
+    {
+      "lambda": 0.0,
+      "success": true,
+      "message": "Optimization terminated successfully",
+      "budget": 184772.0,
+      "opt_total_rev": 1042146.0,
+      "channels": [
+        {
+          "channel": "google",
+          "rel_band": 0.251,
+          "risk_weight": 1.0,
+          "std_spend": 167572.0,
+          "opt_spend": 167572.0,
+          "delta_pct_vs_std": 0.0,
+          "opt_rev": 970755.0
+        },
+        {
+          "channel": "meta",
+          "rel_band": 0.267,
+          "risk_weight": 1.0,
+          "std_spend": 12825.0,
+          "opt_spend": 12825.0,
+          "delta_pct_vs_std": 0.0,
+          "opt_rev": 69846.0
+        },
+        {
+          "channel": "bing",
+          "rel_band": 0.0,
+          "risk_weight": 1.0,
+          "std_spend": 4374.0,
+          "opt_spend": 4374.0,
+          "delta_pct_vs_std": 0.0,
+          "opt_rev": 1545.0
+        }
+      ]
+    },
+    {
+      "lambda": 0.5,
+      "success": true,
+      "message": "Optimization terminated successfully",
+      "budget": 184772.0,
+      "opt_total_rev": 1042137.0,
+      "channels": [
+        {
+          "channel": "google",
+          "rel_band": 0.251,
+          "risk_weight": 0.8745,
+          "std_spend": 167572.0,
+          "opt_spend": 167963.0,
+          "delta_pct_vs_std": 0.2,
+          "opt_rev": 972614.0
+        },
+        {
+          "channel": "meta",
+          "rel_band": 0.267,
+          "risk_weight": 0.8665,
+          "std_spend": 12825.0,
+          "opt_spend": 12435.0,
+          "delta_pct_vs_std": -3.0,
+          "opt_rev": 67978.0
+        },
+        {
+          "channel": "bing",
+          "rel_band": 0.0,
+          "risk_weight": 1.0,
+          "std_spend": 4374.0,
+          "opt_spend": 4374.0,
+          "delta_pct_vs_std": 0.0,
+          "opt_rev": 1545.0
+        }
+      ]
+    },
+    {
+      "lambda": 1.0,
+      "success": true,
+      "message": "Optimization terminated successfully",
+      "budget": 184772.0,
+      "opt_total_rev": 1042095.0,
+      "channels": [
+        {
+          "channel": "google",
+          "rel_band": 0.251,
+          "risk_weight": 0.749,
+          "std_spend": 167572.0,
+          "opt_spend": 168538.0,
+          "delta_pct_vs_std": 0.6,
+          "opt_rev": 975348.0
+        },
+        {
+          "channel": "meta",
+          "rel_band": 0.267,
+          "risk_weight": 0.733,
+          "std_spend": 12825.0,
+          "opt_spend": 11859.0,
+          "delta_pct_vs_std": -7.5,
+          "opt_rev": 65202.0
+        },
+        {
+          "channel": "bing",
+          "rel_band": 0.0,
+          "risk_weight": 1.0,
+          "std_spend": 4374.0,
+          "opt_spend": 4374.0,
+          "delta_pct_vs_std": 0.0,
+          "opt_rev": 1545.0
+        }
+      ]
+    },
+    {
+      "lambda": 2.0,
+      "success": true,
+      "message": "Optimization terminated successfully",
+      "budget": 184772.0,
+      "opt_total_rev": 1041667.0,
+      "channels": [
+        {
+          "channel": "google",
+          "rel_band": 0.251,
+          "risk_weight": 0.498,
+          "std_spend": 167572.0,
+          "opt_spend": 170549.0,
+          "delta_pct_vs_std": 1.8,
+          "opt_rev": 984880.0
+        },
+        {
+          "channel": "meta",
+          "rel_band": 0.267,
+          "risk_weight": 0.466,
+          "std_spend": 12825.0,
+          "opt_spend": 9848.0,
+          "delta_pct_vs_std": -23.2,
+          "opt_rev": 55242.0
+        },
+        {
+          "channel": "bing",
+          "rel_band": 0.0,
+          "risk_weight": 1.0,
+          "std_spend": 4374.0,
+          "opt_spend": 4374.0,
+          "delta_pct_vs_std": 0.0,
+          "opt_rev": 1545.0
+        }
+      ]
+    }
+  ]
+}

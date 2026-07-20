@@ -1,0 +1,2568 @@
+{
+  "bing": {
+    "Demand Gen_NTM_Campaign_01": {
+      "campaign_type": "Audience",
+      "share_pct": 50.0,
+      "cv": 0.0,
+      "high_cv": false,
+      "new_campaign": true,
+      "horizons": {
+        "30d": {
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 4026.88,
+          "actual_revenue": 0.0,
+          "actual_spend": 28.96,
+          "roas_p10": 0.0,
+          "roas_p50": 0.0,
+          "roas_p90": 139.0497,
+          "roas_actual": 0.0
+        },
+        "60d": {
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 4026.88,
+          "actual_revenue": 0.0,
+          "actual_spend": 28.96,
+          "roas_p10": 0.0,
+          "roas_p50": 0.0,
+          "roas_p90": 139.0497,
+          "roas_actual": 0.0
+        },
+        "90d": {
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 4026.88,
+          "actual_revenue": 0.0,
+          "actual_spend": 28.96,
+          "roas_p10": 0.0,
+          "roas_p50": 0.0,
+          "roas_p90": 139.0497,
+          "roas_actual": 0.0
+        }
+      }
+    },
+    "Demand Gen_NTM_Campaign_02": {
+      "campaign_type": "Audience",
+      "share_pct": 50.0,
+      "cv": 0.0,
+      "high_cv": false,
+      "new_campaign": true,
+      "horizons": {
+        "30d": {
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 4026.88,
+          "actual_revenue": 0.0,
+          "actual_spend": 39.48,
+          "roas_p10": 0.0,
+          "roas_p50": 0.0,
+          "roas_p90": 101.9979,
+          "roas_actual": 0.0
+        },
+        "60d": {
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 4026.88,
+          "actual_revenue": 0.0,
+          "actual_spend": 39.48,
+          "roas_p10": 0.0,
+          "roas_p50": 0.0,
+          "roas_p90": 101.9979,
+          "roas_actual": 0.0
+        },
+        "90d": {
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 4026.88,
+          "actual_revenue": 0.0,
+          "actual_spend": 39.48,
+          "roas_p10": 0.0,
+          "roas_p50": 0.0,
+          "roas_p90": 101.9979,
+          "roas_actual": 0.0
+        }
+      }
+    },
+    "Pmax_NTM_Campaign_01": {
+      "campaign_type": "PerformanceMax",
+      "share_pct": 6.25,
+      "cv": 0.0,
+      "high_cv": false,
+      "new_campaign": true,
+      "horizons": {
+        "30d": {
+          "p10": 55.5,
+          "p50": 0.0,
+          "p90": 2851.22,
+          "actual_revenue": 0.0,
+          "actual_spend": 276.81,
+          "roas_p10": 0.2005,
+          "roas_p50": 0.0,
+          "roas_p90": 10.3003,
+          "roas_actual": 0.0
+        },
+        "60d": {
+          "p10": 266.78,
+          "p50": 0.0,
+          "p90": 5680.09,
+          "actual_revenue": 78.0,
+          "actual_spend": 1417.12,
+          "roas_p10": 0.1883,
+          "roas_p50": 0.0,
+          "roas_p90": 4.0082,
+          "roas_actual": 0.055
+        },
+        "90d": {
+          "p10": 378.83,
+          "p50": 0.0,
+          "p90": 8947.68,
+          "actual_revenue": 651.99,
+          "actual_spend": 2214.62,
+          "roas_p10": 0.1711,
+          "roas_p50": 0.0,
+          "roas_p90": 4.0403,
+          "roas_actual": 0.2944
+        }
+      }
+    },
+    "Pmax_NTM_Campaign_02": {
+      "campaign_type": "PerformanceMax",
+      "share_pct": 6.25,
+      "cv": 0.0,
+      "high_cv": false,
+      "new_campaign": true,
+      "horizons": {
+        "30d": {
+          "p10": 55.5,
+          "p50": 0.0,
+          "p90": 2851.22,
+          "actual_revenue": 0.0,
+          "actual_spend": 0.06,
+          "roas_p10": 925.0443,
+          "roas_p50": 0.0,
+          "roas_p90": 47520.3584,
+          "roas_actual": 0.0
+        },
+        "60d": {
+          "p10": 266.78,
+          "p50": 0.0,
+          "p90": 5680.09,
+          "actual_revenue": 0.0,
+          "actual_spend": 0.06,
+          "roas_p10": 4446.3052,
+          "roas_p50": 0.0,
+          "roas_p90": 94668.2414,
+          "roas_actual": 0.0
+        },
+        "90d": {
+          "p10": 378.83,
+          "p50": 0.0,
+          "p90": 8947.68,
+          "actual_revenue": 0.0,
+          "actual_spend": 0.06,
+          "roas_p10": 6313.7611,
+          "roas_p50": 0.0,
+          "roas_p90": 149127.9443,
+          "roas_actual": 0.0
+        }
+      }
+    },
+    "Pmax_NTM_Campaign_03": {
+      "campaign_type": "PerformanceMax",
+      "share_pct": 6.25,
+      "cv": 0.0,
+      "high_cv": false,
+      "new_campaign": true,
+      "horizons": {
+        "30d": {
+          "p10": 55.5,
+          "p50": 0.0,
+          "p90": 2851.22,
+          "actual_revenue": 0.0,
+          "actual_spend": 1.8,
+          "roas_p10": 30.8348,
+          "roas_p50": 0.0,
+          "roas_p90": 1584.0119,
+          "roas_actual": 0.0
+        },
+        "60d": {
+          "p10": 266.78,
+          "p50": 0.0,
+          "p90": 5680.09,
+          "actual_revenue": 504.26,
+          "actual_spend": 762.16,
+          "roas_p10": 0.35,
+          "roas_p50": 0.0,
+          "roas_p90": 7.4526,
+          "roas_actual": 0.6616
+        },
+        "90d": {
+          "p10": 378.83,
+          "p50": 0.0,
+          "p90": 8947.68,
+          "actual_revenue": 785.62,
+          "actual_spend": 1496.81,
+          "roas_p10": 0.2531,
+          "roas_p50": 0.0,
+          "roas_p90": 5.9778,
+          "roas_actual": 0.5249
+        }
+      }
+    },
+    "Pmax_NTM_Campaign_04": {
+      "campaign_type": "PerformanceMax",
+      "share_pct": 6.25,
+      "cv": 0.0,
+      "high_cv": false,
+      "new_campaign": true,
+      "horizons": {
+        "30d": {
+          "p10": 55.5,
+          "p50": 0.0,
+          "p90": 2851.22,
+          "actual_revenue": 0.0,
+          "actual_spend": 1.45,
+          "roas_p10": 38.2777,
+          "roas_p50": 0.0,
+          "roas_p90": 1966.3597,
+          "roas_actual": 0.0
+        },
+        "60d": {
+          "p10": 266.78,
+          "p50": 0.0,
+          "p90": 5680.09,
+          "actual_revenue": 0.0,
+          "actual_spend": 1.45,
+          "roas_p10": 183.985,
+          "roas_p50": 0.0,
+          "roas_p90": 3917.3065,
+          "roas_actual": 0.0
+        },
+        "90d": {
+          "p10": 378.83,
+          "p50": 0.0,
+          "p90": 8947.68,
+          "actual_revenue": 0.0,
+          "actual_spend": 1.45,
+          "roas_p10": 261.2591,
+          "roas_p50": 0.0,
+          "roas_p90": 6170.8115,
+          "roas_actual": 0.0
+        }
+      }
+    },
+    "Pmax_NTM_Campaign_05": {
+      "campaign_type": "PerformanceMax",
+      "share_pct": 6.25,
+      "cv": 0.0,
+      "high_cv": false,
+      "new_campaign": true,
+      "horizons": {
+        "30d": {
+          "p10": 55.5,
+          "p50": 0.0,
+          "p90": 2851.22,
+          "actual_revenue": 0.0,
+          "actual_spend": 0.49,
+          "roas_p10": 113.2707,
+          "roas_p50": 0.0,
+          "roas_p90": 5818.8194,
+          "roas_actual": 0.0
+        },
+        "60d": {
+          "p10": 266.78,
+          "p50": 0.0,
+          "p90": 5680.09,
+          "actual_revenue": 0.0,
+          "actual_spend": 0.49,
+          "roas_p10": 544.4455,
+          "roas_p50": 0.0,
+          "roas_p90": 11592.0296,
+          "roas_actual": 0.0
+        },
+        "90d": {
+          "p10": 378.83,
+          "p50": 0.0,
+          "p90": 8947.68,
+          "actual_revenue": 0.0,
+          "actual_spend": 0.49,
+          "roas_p10": 773.1136,
+          "roas_p50": 0.0,
+          "roas_p90": 18260.5646,
+          "roas_actual": 0.0
+        }
+      }
+    },
+    "Pmax_NTM_Campaign_06": {
+      "campaign_type": "PerformanceMax",
+      "share_pct": 6.25,
+      "cv": 0.0,
+      "high_cv": false,
+      "new_campaign": true,
+      "horizons": {
+        "30d": {
+          "p10": 55.5,
+          "p50": 0.0,
+          "p90": 2851.22,
+          "actual_revenue": 0.0,
+          "actual_spend": 43.47,
+          "roas_p10": 1.2768,
+          "roas_p50": 0.0,
+          "roas_p90": 65.5906,
+          "roas_actual": 0.0
+        },
+        "60d": {
+          "p10": 266.78,
+          "p50": 0.0,
+          "p90": 5680.09,
+          "actual_revenue": 0.0,
+          "actual_spend": 43.47,
+          "roas_p10": 6.1371,
+          "roas_p50": 0.0,
+          "roas_p90": 130.667,
+          "roas_actual": 0.0
+        },
+        "90d": {
+          "p10": 378.83,
+          "p50": 0.0,
+          "p90": 8947.68,
+          "actual_revenue": 0.0,
+          "actual_spend": 43.47,
+          "roas_p10": 8.7146,
+          "roas_p50": 0.0,
+          "roas_p90": 205.8357,
+          "roas_actual": 0.0
+        }
+      }
+    },
+    "Pmax_NTM_Campaign_07": {
+      "campaign_type": "PerformanceMax",
+      "share_pct": 6.25,
+      "cv": 0.0,
+      "high_cv": false,
+      "new_campaign": true,
+      "horizons": {
+        "30d": {
+          "p10": 55.5,
+          "p50": 0.0,
+          "p90": 2851.22,
+          "actual_revenue": 0.0,
+          "actual_spend": 0.08,
+          "roas_p10": 693.7832,
+          "roas_p50": 0.0,
+          "roas_p90": 35640.2688,
+          "roas_actual": 0.0
+        },
+        "60d": {
+          "p10": 266.78,
+          "p50": 0.0,
+          "p90": 5680.09,
+          "actual_revenue": 0.0,
+          "actual_spend": 0.08,
+          "roas_p10": 3334.7289,
+          "roas_p50": 0.0,
+          "roas_p90": 71001.181,
+          "roas_actual": 0.0
+        },
+        "90d": {
+          "p10": 378.83,
+          "p50": 0.0,
+          "p90": 8947.68,
+          "actual_revenue": 0.0,
+          "actual_spend": 0.08,
+          "roas_p10": 4735.3208,
+          "roas_p50": 0.0,
+          "roas_p90": 111845.9582,
+          "roas_actual": 0.0
+        }
+      }
+    },
+    "Pmax_NTM_Campaign_09": {
+      "campaign_type": "PerformanceMax",
+      "share_pct": 6.25,
+      "cv": 0.0,
+      "high_cv": false,
+      "new_campaign": true,
+      "horizons": {
+        "30d": {
+          "p10": 55.5,
+          "p50": 0.0,
+          "p90": 2851.22,
+          "actual_revenue": 0.0,
+          "actual_spend": 42.6,
+          "roas_p10": 1.3029,
+          "roas_p50": 0.0,
+          "roas_p90": 66.9301,
+          "roas_actual": 0.0
+        },
+        "60d": {
+          "p10": 266.78,
+          "p50": 0.0,
+          "p90": 5680.09,
+          "actual_revenue": 0.0,
+          "actual_spend": 42.6,
+          "roas_p10": 6.2624,
+          "roas_p50": 0.0,
+          "roas_p90": 133.3356,
+          "roas_actual": 0.0
+        },
+        "90d": {
+          "p10": 378.83,
+          "p50": 0.0,
+          "p90": 8947.68,
+          "actual_revenue": 0.0,
+          "actual_spend": 42.6,
+          "roas_p10": 8.8926,
+          "roas_p50": 0.0,
+          "roas_p90": 210.0394,
+          "roas_actual": 0.0
+        }
+      }
+    },
+    "Pmax_NTM_Campaign_12": {
+      "campaign_type": "PerformanceMax",
+      "share_pct": 6.25,
+      "cv": 0.0,
+      "high_cv": false,
+      "new_campaign": true,
+      "horizons": {
+        "30d": {
+          "p10": 55.5,
+          "p50": 0.0,
+          "p90": 2851.22,
+          "actual_revenue": 0.0,
+          "actual_spend": 0.15,
+          "roas_p10": 370.0177,
+          "roas_p50": 0.0,
+          "roas_p90": 19008.1434,
+          "roas_actual": 0.0
+        },
+        "60d": {
+          "p10": 266.78,
+          "p50": 0.0,
+          "p90": 5680.09,
+          "actual_revenue": 0.0,
+          "actual_spend": 0.15,
+          "roas_p10": 1778.5221,
+          "roas_p50": 0.0,
+          "roas_p90": 37867.2965,
+          "roas_actual": 0.0
+        },
+        "90d": {
+          "p10": 378.83,
+          "p50": 0.0,
+          "p90": 8947.68,
+          "actual_revenue": 0.0,
+          "actual_spend": 0.15,
+          "roas_p10": 2525.5044,
+          "roas_p50": 0.0,
+          "roas_p90": 59651.1777,
+          "roas_actual": 0.0
+        }
+      }
+    },
+    "Pmax_NTM_Campaign_13": {
+      "campaign_type": "PerformanceMax",
+      "share_pct": 6.25,
+      "cv": 0.0,
+      "high_cv": false,
+      "new_campaign": true,
+      "horizons": {
+        "30d": {
+          "p10": 55.5,
+          "p50": 0.0,
+          "p90": 2851.22,
+          "actual_revenue": 118.79,
+          "actual_spend": 216.4,
+          "roas_p10": 0.2565,
+          "roas_p50": 0.0,
+          "roas_p90": 13.1757,
+          "roas_actual": 0.5489
+        },
+        "60d": {
+          "p10": 266.78,
+          "p50": 0.0,
+          "p90": 5680.09,
+          "actual_revenue": 118.79,
+          "actual_spend": 216.4,
+          "roas_p10": 1.2328,
+          "roas_p50": 0.0,
+          "roas_p90": 26.2481,
+          "roas_actual": 0.5489
+        },
+        "90d": {
+          "p10": 378.83,
+          "p50": 0.0,
+          "p90": 8947.68,
+          "actual_revenue": 118.79,
+          "actual_spend": 216.4,
+          "roas_p10": 1.7506,
+          "roas_p50": 0.0,
+          "roas_p90": 41.3479,
+          "roas_actual": 0.5489
+        }
+      }
+    },
+    "Pmax_NTM_Campaign_14": {
+      "campaign_type": "PerformanceMax",
+      "share_pct": 6.25,
+      "cv": 0.0,
+      "high_cv": false,
+      "new_campaign": true,
+      "horizons": {
+        "30d": {
+          "p10": 55.5,
+          "p50": 0.0,
+          "p90": 2851.22,
+          "actual_revenue": 0.0,
+          "actual_spend": 41.94,
+          "roas_p10": 1.3234,
+          "roas_p50": 0.0,
+          "roas_p90": 67.9833,
+          "roas_actual": 0.0
+        },
+        "60d": {
+          "p10": 266.78,
+          "p50": 0.0,
+          "p90": 5680.09,
+          "actual_revenue": 0.0,
+          "actual_spend": 41.94,
+          "roas_p10": 6.361,
+          "roas_p50": 0.0,
+          "roas_p90": 135.4338,
+          "roas_actual": 0.0
+        },
+        "90d": {
+          "p10": 378.83,
+          "p50": 0.0,
+          "p90": 8947.68,
+          "actual_revenue": 0.0,
+          "actual_spend": 41.94,
+          "roas_p10": 9.0326,
+          "roas_p50": 0.0,
+          "roas_p90": 213.3447,
+          "roas_actual": 0.0
+        }
+      }
+    },
+    "Pmax_NTM_Campaign_15": {
+      "campaign_type": "PerformanceMax",
+      "share_pct": 6.25,
+      "cv": 0.0,
+      "high_cv": false,
+      "new_campaign": true,
+      "horizons": {
+        "30d": {
+          "p10": 55.5,
+          "p50": 0.0,
+          "p90": 2851.22,
+          "actual_revenue": 0.0,
+          "actual_spend": 42.84,
+          "roas_p10": 1.2956,
+          "roas_p50": 0.0,
+          "roas_p90": 66.5551,
+          "roas_actual": 0.0
+        },
+        "60d": {
+          "p10": 266.78,
+          "p50": 0.0,
+          "p90": 5680.09,
+          "actual_revenue": 0.0,
+          "actual_spend": 42.84,
+          "roas_p10": 6.2273,
+          "roas_p50": 0.0,
+          "roas_p90": 132.5886,
+          "roas_actual": 0.0
+        },
+        "90d": {
+          "p10": 378.83,
+          "p50": 0.0,
+          "p90": 8947.68,
+          "actual_revenue": 0.0,
+          "actual_spend": 42.84,
+          "roas_p10": 8.8428,
+          "roas_p50": 0.0,
+          "roas_p90": 208.8627,
+          "roas_actual": 0.0
+        }
+      }
+    },
+    "Pmax_NTM_Campaign_16": {
+      "campaign_type": "PerformanceMax",
+      "share_pct": 6.25,
+      "cv": 0.0,
+      "high_cv": false,
+      "new_campaign": true,
+      "horizons": {
+        "30d": {
+          "p10": 55.5,
+          "p50": 0.0,
+          "p90": 2851.22,
+          "actual_revenue": 0.0,
+          "actual_spend": 0.83,
+          "roas_p10": 66.8707,
+          "roas_p50": 0.0,
+          "roas_p90": 3435.2066,
+          "roas_actual": 0.0
+        },
+        "60d": {
+          "p10": 266.78,
+          "p50": 0.0,
+          "p90": 5680.09,
+          "actual_revenue": 0.0,
+          "actual_spend": 0.83,
+          "roas_p10": 321.4197,
+          "roas_p50": 0.0,
+          "roas_p90": 6843.4873,
+          "roas_actual": 0.0
+        },
+        "90d": {
+          "p10": 378.83,
+          "p50": 0.0,
+          "p90": 8947.68,
+          "actual_revenue": 0.0,
+          "actual_spend": 0.83,
+          "roas_p10": 456.4165,
+          "roas_p50": 0.0,
+          "roas_p90": 10780.3333,
+          "roas_actual": 0.0
+        }
+      }
+    },
+    "Pmax_NTM_Campaign_17": {
+      "campaign_type": "PerformanceMax",
+      "share_pct": 6.25,
+      "cv": 0.0,
+      "high_cv": false,
+      "new_campaign": true,
+      "horizons": {
+        "30d": {
+          "p10": 55.5,
+          "p50": 0.0,
+          "p90": 2851.22,
+          "actual_revenue": 0.0,
+          "actual_spend": 7.44,
+          "roas_p10": 7.46,
+          "roas_p50": 0.0,
+          "roas_p90": 383.2287,
+          "roas_actual": 0.0
+        },
+        "60d": {
+          "p10": 266.78,
+          "p50": 0.0,
+          "p90": 5680.09,
+          "actual_revenue": 0.0,
+          "actual_spend": 7.44,
+          "roas_p10": 35.8573,
+          "roas_p50": 0.0,
+          "roas_p90": 763.4536,
+          "roas_actual": 0.0
+        },
+        "90d": {
+          "p10": 378.83,
+          "p50": 0.0,
+          "p90": 8947.68,
+          "actual_revenue": 0.0,
+          "actual_spend": 7.44,
+          "roas_p10": 50.9174,
+          "roas_p50": 0.0,
+          "roas_p90": 1202.6447,
+          "roas_actual": 0.0
+        }
+      }
+    },
+    "Pmax_NTM_Campaign_18": {
+      "campaign_type": "PerformanceMax",
+      "share_pct": 6.25,
+      "cv": 0.0,
+      "high_cv": false,
+      "new_campaign": true,
+      "horizons": {
+        "30d": {
+          "p10": 55.5,
+          "p50": 0.0,
+          "p90": 2851.22,
+          "actual_revenue": 0.0,
+          "actual_spend": 41.44,
+          "roas_p10": 1.3393,
+          "roas_p50": 0.0,
+          "roas_p90": 68.8036,
+          "roas_actual": 0.0
+        },
+        "60d": {
+          "p10": 266.78,
+          "p50": 0.0,
+          "p90": 5680.09,
+          "actual_revenue": 0.0,
+          "actual_spend": 41.44,
+          "roas_p10": 6.4377,
+          "roas_p50": 0.0,
+          "roas_p90": 137.0679,
+          "roas_actual": 0.0
+        },
+        "90d": {
+          "p10": 378.83,
+          "p50": 0.0,
+          "p90": 8947.68,
+          "actual_revenue": 0.0,
+          "actual_spend": 41.44,
+          "roas_p10": 9.1415,
+          "roas_p50": 0.0,
+          "roas_p90": 215.9188,
+          "roas_actual": 0.0
+        }
+      }
+    },
+    "Pmax_NTM_Campaign_19": {
+      "campaign_type": "PerformanceMax",
+      "share_pct": 6.25,
+      "cv": 0.0,
+      "high_cv": false,
+      "new_campaign": true,
+      "horizons": {
+        "30d": {
+          "p10": 55.5,
+          "p50": 0.0,
+          "p90": 2851.22,
+          "actual_revenue": 0.0,
+          "actual_spend": 0.04,
+          "roas_p10": 1387.5664,
+          "roas_p50": 0.0,
+          "roas_p90": 71280.5377,
+          "roas_actual": 0.0
+        },
+        "60d": {
+          "p10": 266.78,
+          "p50": 0.0,
+          "p90": 5680.09,
+          "actual_revenue": 0.0,
+          "actual_spend": 0.04,
+          "roas_p10": 6669.4578,
+          "roas_p50": 0.0,
+          "roas_p90": 142002.362,
+          "roas_actual": 0.0
+        },
+        "90d": {
+          "p10": 378.83,
+          "p50": 0.0,
+          "p90": 8947.68,
+          "actual_revenue": 0.0,
+          "actual_spend": 0.04,
+          "roas_p10": 9470.6416,
+          "roas_p50": 0.0,
+          "roas_p90": 223691.9164,
+          "roas_actual": 0.0
+        }
+      }
+    },
+    "Search_NTM_Campaign_01": {
+      "campaign_type": "Search",
+      "share_pct": 20.1019,
+      "cv": 0.0,
+      "high_cv": false,
+      "new_campaign": true,
+      "horizons": {
+        "30d": {
+          "p10": 178.51,
+          "p50": 0.0,
+          "p90": 9170.4,
+          "actual_revenue": 79.06,
+          "actual_spend": 52.64,
+          "roas_p10": 3.3912,
+          "roas_p50": 0.0,
+          "roas_p90": 174.2097,
+          "roas_actual": 1.5019
+        },
+        "60d": {
+          "p10": 858.04,
+          "p50": 99.65,
+          "p90": 18268.92,
+          "actual_revenue": 475.33,
+          "actual_spend": 997.57,
+          "roas_p10": 0.8601,
+          "roas_p50": 0.0999,
+          "roas_p90": 18.3134,
+          "roas_actual": 0.4765
+        },
+        "90d": {
+          "p10": 1218.42,
+          "p50": 258.45,
+          "p90": 28778.46,
+          "actual_revenue": 475.33,
+          "actual_spend": 997.57,
+          "roas_p10": 1.2214,
+          "roas_p50": 0.2591,
+          "roas_p90": 28.8486,
+          "roas_actual": 0.4765
+        }
+      }
+    },
+    "Search_TM_Campaign_02": {
+      "campaign_type": "Search",
+      "share_pct": 39.6943,
+      "cv": 2.4733,
+      "high_cv": true,
+      "new_campaign": false,
+      "horizons": {
+        "30d": {
+          "p10": 423.0,
+          "p50": 0.0,
+          "p90": 21730.02,
+          "actual_revenue": 0.0,
+          "actual_spend": 0.66,
+          "roas_p10": 640.9128,
+          "roas_p50": 0.0,
+          "roas_p90": 32924.2661,
+          "roas_actual": 0.0
+        },
+        "60d": {
+          "p10": 1993.84,
+          "p50": 196.77,
+          "p90": 43250.35,
+          "actual_revenue": 1707.63,
+          "actual_spend": 719.79,
+          "roas_p10": 2.77,
+          "roas_p50": 0.2734,
+          "roas_p90": 60.0875,
+          "roas_actual": 2.3724
+        },
+        "90d": {
+          "p10": 2785.08,
+          "p50": 510.35,
+          "p90": 68090.86,
+          "actual_revenue": 5196.25,
+          "actual_spend": 1790.35,
+          "roas_p10": 1.5556,
+          "roas_p50": 0.2851,
+          "roas_p90": 38.0322,
+          "roas_actual": 2.9024
+        }
+      }
+    },
+    "Search_TM_Campaign_05": {
+      "campaign_type": "Search",
+      "share_pct": 20.1019,
+      "cv": 0.0,
+      "high_cv": false,
+      "new_campaign": true,
+      "horizons": {
+        "30d": {
+          "p10": 178.51,
+          "p50": 0.0,
+          "p90": 9170.4,
+          "actual_revenue": 0.0,
+          "actual_spend": 0.54,
+          "roas_p10": 330.5805,
+          "roas_p50": 0.0,
+          "roas_p90": 16982.2208,
+          "roas_actual": 0.0
+        },
+        "60d": {
+          "p10": 858.04,
+          "p50": 99.65,
+          "p90": 18268.92,
+          "actual_revenue": 1617.94,
+          "actual_spend": 628.88,
+          "roas_p10": 1.3644,
+          "roas_p50": 0.1585,
+          "roas_p90": 29.0499,
+          "roas_actual": 2.5727
+        },
+        "90d": {
+          "p10": 1218.42,
+          "p50": 258.45,
+          "p90": 28778.46,
+          "actual_revenue": 2913.04,
+          "actual_spend": 1715.86,
+          "roas_p10": 0.7101,
+          "roas_p50": 0.1506,
+          "roas_p90": 16.772,
+          "roas_actual": 1.6977
+        }
+      }
+    },
+    "Search_TM_Campaign_06": {
+      "campaign_type": "Search",
+      "share_pct": 20.1019,
+      "cv": 0.0,
+      "high_cv": false,
+      "new_campaign": true,
+      "horizons": {
+        "30d": {
+          "p10": 178.51,
+          "p50": 0.0,
+          "p90": 9170.4,
+          "actual_revenue": 108.0,
+          "actual_spend": 1.74,
+          "roas_p10": 102.594,
+          "roas_p50": 0.0,
+          "roas_p90": 5270.3444,
+          "roas_actual": 62.069
+        },
+        "60d": {
+          "p10": 858.04,
+          "p50": 99.65,
+          "p90": 18268.92,
+          "actual_revenue": 108.0,
+          "actual_spend": 1.74,
+          "roas_p10": 493.1267,
+          "roas_p50": 57.2702,
+          "roas_p90": 10499.3786,
+          "roas_actual": 62.069
+        },
+        "90d": {
+          "p10": 1218.42,
+          "p50": 258.45,
+          "p90": 28778.46,
+          "actual_revenue": 108.0,
+          "actual_spend": 1.74,
+          "roas_p10": 700.2408,
+          "roas_p50": 148.5334,
+          "roas_p90": 16539.3455,
+          "roas_actual": 62.069
+        }
+      }
+    },
+    "Shopping_NTM_Campaign_01": {
+      "campaign_type": "Shopping",
+      "share_pct": 100.0,
+      "cv": 0.0,
+      "high_cv": false,
+      "new_campaign": true,
+      "horizons": {
+        "30d": {
+          "p10": 151.8,
+          "p50": 0.0,
+          "p90": 35715.33,
+          "actual_revenue": 0.0,
+          "actual_spend": 0.82,
+          "roas_p10": 185.1236,
+          "roas_p50": 0.0,
+          "roas_p90": 43555.2815,
+          "roas_actual": 0.0
+        },
+        "60d": {
+          "p10": 3532.21,
+          "p50": 0.0,
+          "p90": 80977.3,
+          "actual_revenue": 0.0,
+          "actual_spend": 11.11,
+          "roas_p10": 317.9309,
+          "roas_p50": 0.0,
+          "roas_p90": 7288.6857,
+          "roas_actual": 0.0
+        },
+        "90d": {
+          "p10": 5324.97,
+          "p50": 0.0,
+          "p90": 133258.61,
+          "actual_revenue": 465.57,
+          "actual_spend": 25.63,
+          "roas_p10": 207.7631,
+          "roas_p50": 0.0,
+          "roas_p90": 5199.3216,
+          "roas_actual": 18.165
+        }
+      }
+    }
+  },
+  "google": {
+    "Pmax_NTM_Campaign_01": {
+      "campaign_type": "PERFORMANCE_MAX",
+      "share_pct": 2.7015,
+      "cv": 2.2267,
+      "high_cv": true,
+      "new_campaign": false,
+      "horizons": {
+        "30d": {
+          "p10": 1087.75,
+          "p50": 3529.69,
+          "p90": 8078.45,
+          "actual_revenue": 12747.78,
+          "actual_spend": 2480.25,
+          "roas_p10": 0.4386,
+          "roas_p50": 1.4231,
+          "roas_p90": 3.2571,
+          "roas_actual": 5.1397
+        },
+        "60d": {
+          "p10": 2016.1,
+          "p50": 6395.43,
+          "p90": 15349.9,
+          "actual_revenue": 20061.53,
+          "actual_spend": 3722.48,
+          "roas_p10": 0.5416,
+          "roas_p50": 1.7181,
+          "roas_p90": 4.1236,
+          "roas_actual": 5.3893
+        },
+        "90d": {
+          "p10": 2973.23,
+          "p50": 9161.42,
+          "p90": 21776.19,
+          "actual_revenue": 27113.66,
+          "actual_spend": 5651.5,
+          "roas_p10": 0.5261,
+          "roas_p50": 1.6211,
+          "roas_p90": 3.8532,
+          "roas_actual": 4.7976
+        }
+      }
+    },
+    "Pmax_NTM_Campaign_02": {
+      "campaign_type": "PERFORMANCE_MAX",
+      "share_pct": 0.8393,
+      "cv": 2.1256,
+      "high_cv": true,
+      "new_campaign": false,
+      "horizons": {
+        "30d": {
+          "p10": 337.95,
+          "p50": 1096.64,
+          "p90": 2509.9,
+          "actual_revenue": 0.0,
+          "actual_spend": 0.0,
+          "roas_p10": null,
+          "roas_p50": null,
+          "roas_p90": null,
+          "roas_actual": null
+        },
+        "60d": {
+          "p10": 626.38,
+          "p50": 1987.0,
+          "p90": 4769.07,
+          "actual_revenue": 8243.04,
+          "actual_spend": 1691.75,
+          "roas_p10": 0.3703,
+          "roas_p50": 1.1745,
+          "roas_p90": 2.819,
+          "roas_actual": 4.8725
+        },
+        "90d": {
+          "p10": 923.75,
+          "p50": 2846.37,
+          "p90": 6765.66,
+          "actual_revenue": 15765.88,
+          "actual_spend": 4066.53,
+          "roas_p10": 0.2272,
+          "roas_p50": 0.7,
+          "roas_p90": 1.6637,
+          "roas_actual": 3.877
+        }
+      }
+    },
+    "Pmax_NTM_Campaign_09": {
+      "campaign_type": "PERFORMANCE_MAX",
+      "share_pct": 2.0583,
+      "cv": 1.7601,
+      "high_cv": true,
+      "new_campaign": false,
+      "horizons": {
+        "30d": {
+          "p10": 828.76,
+          "p50": 2689.29,
+          "p90": 6155.02,
+          "actual_revenue": 9707.45,
+          "actual_spend": 1635.14,
+          "roas_p10": 0.5068,
+          "roas_p50": 1.6447,
+          "roas_p90": 3.7642,
+          "roas_actual": 5.9368
+        },
+        "60d": {
+          "p10": 1536.07,
+          "p50": 4872.71,
+          "p90": 11695.17,
+          "actual_revenue": 19256.82,
+          "actual_spend": 5727.31,
+          "roas_p10": 0.2682,
+          "roas_p50": 0.8508,
+          "roas_p90": 2.042,
+          "roas_actual": 3.3623
+        },
+        "90d": {
+          "p10": 2265.32,
+          "p50": 6980.14,
+          "p90": 16591.4,
+          "actual_revenue": 30192.45,
+          "actual_spend": 11197.96,
+          "roas_p10": 0.2023,
+          "roas_p50": 0.6233,
+          "roas_p90": 1.4816,
+          "roas_actual": 2.6962
+        }
+      }
+    },
+    "Pmax_NTM_Campaign_10": {
+      "campaign_type": "PERFORMANCE_MAX",
+      "share_pct": 19.881,
+      "cv": 1.7301,
+      "high_cv": true,
+      "new_campaign": false,
+      "horizons": {
+        "30d": {
+          "p10": 8004.87,
+          "p50": 25975.41,
+          "p90": 59450.21,
+          "actual_revenue": 23670.82,
+          "actual_spend": 3745.75,
+          "roas_p10": 2.1371,
+          "roas_p50": 6.9346,
+          "roas_p90": 15.8714,
+          "roas_actual": 6.3194
+        },
+        "60d": {
+          "p10": 14836.67,
+          "p50": 47064.64,
+          "p90": 112961.57,
+          "actual_revenue": 43360.15,
+          "actual_spend": 6614.42,
+          "roas_p10": 2.2431,
+          "roas_p50": 7.1155,
+          "roas_p90": 17.0781,
+          "roas_actual": 6.5554
+        },
+        "90d": {
+          "p10": 21880.31,
+          "p50": 67419.9,
+          "p90": 160253.37,
+          "actual_revenue": 49694.95,
+          "actual_spend": 7596.94,
+          "roas_p10": 2.8801,
+          "roas_p50": 8.8746,
+          "roas_p90": 21.0945,
+          "roas_actual": 6.5414
+        }
+      }
+    },
+    "Pmax_NTM_Campaign_12": {
+      "campaign_type": "PERFORMANCE_MAX",
+      "share_pct": 4.9395,
+      "cv": 1.8454,
+      "high_cv": true,
+      "new_campaign": false,
+      "horizons": {
+        "30d": {
+          "p10": 1988.86,
+          "p50": 6453.74,
+          "p90": 14770.75,
+          "actual_revenue": 14797.12,
+          "actual_spend": 3533.89,
+          "roas_p10": 0.5628,
+          "roas_p50": 1.8262,
+          "roas_p90": 4.1797,
+          "roas_actual": 4.1872
+        },
+        "60d": {
+          "p10": 3686.26,
+          "p50": 11693.48,
+          "p90": 28065.96,
+          "actual_revenue": 24965.98,
+          "actual_spend": 5373.95,
+          "roas_p10": 0.6859,
+          "roas_p50": 2.176,
+          "roas_p90": 5.2226,
+          "roas_actual": 4.6457
+        },
+        "90d": {
+          "p10": 5436.29,
+          "p50": 16750.86,
+          "p90": 39815.88,
+          "actual_revenue": 32488.8,
+          "actual_spend": 5994.55,
+          "roas_p10": 0.9069,
+          "roas_p50": 2.7943,
+          "roas_p90": 6.642,
+          "roas_actual": 5.4197
+        }
+      }
+    },
+    "Pmax_NTM_Campaign_14": {
+      "campaign_type": "PERFORMANCE_MAX",
+      "share_pct": 2.0192,
+      "cv": 2.2794,
+      "high_cv": true,
+      "new_campaign": false,
+      "horizons": {
+        "30d": {
+          "p10": 812.99,
+          "p50": 2638.12,
+          "p90": 6037.9,
+          "actual_revenue": 11404.27,
+          "actual_spend": 1628.92,
+          "roas_p10": 0.4991,
+          "roas_p50": 1.6196,
+          "roas_p90": 3.7067,
+          "roas_actual": 7.0011
+        },
+        "60d": {
+          "p10": 1506.85,
+          "p50": 4779.99,
+          "p90": 11472.64,
+          "actual_revenue": 37146.59,
+          "actual_spend": 6283.62,
+          "roas_p10": 0.2398,
+          "roas_p50": 0.7607,
+          "roas_p90": 1.8258,
+          "roas_actual": 5.9117
+        },
+        "90d": {
+          "p10": 2222.22,
+          "p50": 6847.32,
+          "p90": 16275.7,
+          "actual_revenue": 64578.91,
+          "actual_spend": 13926.81,
+          "roas_p10": 0.1596,
+          "roas_p50": 0.4917,
+          "roas_p90": 1.1687,
+          "roas_actual": 4.637
+        }
+      }
+    },
+    "Pmax_NTM_Campaign_15": {
+      "campaign_type": "PERFORMANCE_MAX",
+      "share_pct": 7.7103,
+      "cv": 1.6735,
+      "high_cv": true,
+      "new_campaign": false,
+      "horizons": {
+        "30d": {
+          "p10": 3104.47,
+          "p50": 10073.87,
+          "p90": 23056.18,
+          "actual_revenue": 35061.08,
+          "actual_spend": 1097.3,
+          "roas_p10": 2.8292,
+          "roas_p50": 9.1806,
+          "roas_p90": 21.0117,
+          "roas_actual": 31.9521
+        },
+        "60d": {
+          "p10": 5754.01,
+          "p50": 18252.77,
+          "p90": 43809.13,
+          "actual_revenue": 43205.42,
+          "actual_spend": 1931.93,
+          "roas_p10": 2.9784,
+          "roas_p50": 9.4479,
+          "roas_p90": 22.6763,
+          "roas_actual": 22.3638
+        },
+        "90d": {
+          "p10": 8485.7,
+          "p50": 26147.01,
+          "p90": 62149.99,
+          "actual_revenue": 50379.46,
+          "actual_spend": 3035.36,
+          "roas_p10": 2.7956,
+          "roas_p50": 8.6142,
+          "roas_p90": 20.4754,
+          "roas_actual": 16.5975
+        }
+      }
+    },
+    "Pmax_NTM_Campaign_16": {
+      "campaign_type": "PERFORMANCE_MAX",
+      "share_pct": 2.4706,
+      "cv": 2.2048,
+      "high_cv": true,
+      "new_campaign": false,
+      "horizons": {
+        "30d": {
+          "p10": 994.77,
+          "p50": 3227.99,
+          "p90": 7387.94,
+          "actual_revenue": 167.4,
+          "actual_spend": 82.89,
+          "roas_p10": 12.0006,
+          "roas_p50": 38.9413,
+          "roas_p90": 89.1254,
+          "roas_actual": 2.0195
+        },
+        "60d": {
+          "p10": 1843.77,
+          "p50": 5848.77,
+          "p90": 14037.85,
+          "actual_revenue": 167.4,
+          "actual_spend": 82.89,
+          "roas_p10": 22.2425,
+          "roas_p50": 70.5574,
+          "roas_p90": 169.3474,
+          "roas_actual": 2.0195
+        },
+        "90d": {
+          "p10": 2719.09,
+          "p50": 8378.34,
+          "p90": 19914.85,
+          "actual_revenue": 167.4,
+          "actual_spend": 82.89,
+          "roas_p10": 32.8021,
+          "roas_p50": 101.0732,
+          "roas_p90": 240.2454,
+          "roas_actual": 2.0195
+        }
+      }
+    },
+    "Pmax_NTM_Campaign_19": {
+      "campaign_type": "PERFORMANCE_MAX",
+      "share_pct": 5.0188,
+      "cv": 2.1143,
+      "high_cv": true,
+      "new_campaign": false,
+      "horizons": {
+        "30d": {
+          "p10": 2020.77,
+          "p50": 6557.29,
+          "p90": 15007.74,
+          "actual_revenue": 10671.45,
+          "actual_spend": 4891.35,
+          "roas_p10": 0.4131,
+          "roas_p50": 1.3406,
+          "roas_p90": 3.0682,
+          "roas_actual": 2.1817
+        },
+        "60d": {
+          "p10": 3745.4,
+          "p50": 11881.1,
+          "p90": 28516.27,
+          "actual_revenue": 15830.3,
+          "actual_spend": 6780.34,
+          "roas_p10": 0.5524,
+          "roas_p50": 1.7523,
+          "roas_p90": 4.2057,
+          "roas_actual": 2.3347
+        },
+        "90d": {
+          "p10": 5523.51,
+          "p50": 17019.63,
+          "p90": 40454.71,
+          "actual_revenue": 26051.2,
+          "actual_spend": 8787.0,
+          "roas_p10": 0.6286,
+          "roas_p50": 1.9369,
+          "roas_p90": 4.6039,
+          "roas_actual": 2.9647
+        }
+      }
+    },
+    "Pmax_NTM_Campaign_27": {
+      "campaign_type": "PERFORMANCE_MAX",
+      "share_pct": 1.4929,
+      "cv": 3.6302,
+      "high_cv": true,
+      "new_campaign": false,
+      "horizons": {
+        "30d": {
+          "p10": 601.09,
+          "p50": 1950.49,
+          "p90": 4464.12,
+          "actual_revenue": 4955.62,
+          "actual_spend": 941.31,
+          "roas_p10": 0.6386,
+          "roas_p50": 2.0721,
+          "roas_p90": 4.7424,
+          "roas_actual": 5.2646
+        },
+        "60d": {
+          "p10": 1114.09,
+          "p50": 3534.08,
+          "p90": 8482.29,
+          "actual_revenue": 9070.59,
+          "actual_spend": 3434.11,
+          "roas_p10": 0.3244,
+          "roas_p50": 1.0291,
+          "roas_p90": 2.47,
+          "roas_actual": 2.6413
+        },
+        "90d": {
+          "p10": 1642.99,
+          "p50": 5062.56,
+          "p90": 12033.43,
+          "actual_revenue": 16559.98,
+          "actual_spend": 5375.64,
+          "roas_p10": 0.3056,
+          "roas_p50": 0.9418,
+          "roas_p90": 2.2385,
+          "roas_actual": 3.0806
+        }
+      }
+    },
+    "Pmax_NTM_Campaign_31": {
+      "campaign_type": "PERFORMANCE_MAX",
+      "share_pct": 4.3205,
+      "cv": 2.0224,
+      "high_cv": true,
+      "new_campaign": false,
+      "horizons": {
+        "30d": {
+          "p10": 1739.61,
+          "p50": 5644.94,
+          "p90": 12919.64,
+          "actual_revenue": 22118.91,
+          "actual_spend": 4451.42,
+          "roas_p10": 0.3908,
+          "roas_p50": 1.2681,
+          "roas_p90": 2.9024,
+          "roas_actual": 4.969
+        },
+        "60d": {
+          "p10": 3224.29,
+          "p50": 10228.03,
+          "p90": 24548.66,
+          "actual_revenue": 33634.13,
+          "actual_spend": 6859.9,
+          "roas_p10": 0.47,
+          "roas_p50": 1.491,
+          "roas_p90": 3.5786,
+          "roas_actual": 4.903
+        },
+        "90d": {
+          "p10": 4755.0,
+          "p50": 14651.6,
+          "p90": 34826.05,
+          "actual_revenue": 39659.63,
+          "actual_spend": 7974.9,
+          "roas_p10": 0.5962,
+          "roas_p50": 1.8372,
+          "roas_p90": 4.367,
+          "roas_actual": 4.9731
+        }
+      }
+    },
+    "Pmax_NTM_Campaign_33": {
+      "campaign_type": "PERFORMANCE_MAX",
+      "share_pct": 3.5104,
+      "cv": 1.4206,
+      "high_cv": false,
+      "new_campaign": false,
+      "horizons": {
+        "30d": {
+          "p10": 1942.26,
+          "p50": 4586.48,
+          "p90": 9512.02,
+          "actual_revenue": 2166.7,
+          "actual_spend": 856.4,
+          "roas_p10": 2.2679,
+          "roas_p50": 5.3555,
+          "roas_p90": 11.1069,
+          "roas_actual": 2.53
+        },
+        "60d": {
+          "p10": 3568.13,
+          "p50": 8310.21,
+          "p90": 18006.39,
+          "actual_revenue": 6508.93,
+          "actual_spend": 3587.98,
+          "roas_p10": 0.9945,
+          "roas_p50": 2.3161,
+          "roas_p90": 5.0185,
+          "roas_actual": 1.8141
+        },
+        "90d": {
+          "p10": 5203.56,
+          "p50": 11904.33,
+          "p90": 25564.01,
+          "actual_revenue": 11017.87,
+          "actual_spend": 5725.76,
+          "roas_p10": 0.9088,
+          "roas_p50": 2.0791,
+          "roas_p90": 4.4647,
+          "roas_actual": 1.9243
+        }
+      }
+    },
+    "Pmax_NTM_Campaign_34": {
+      "campaign_type": "PERFORMANCE_MAX",
+      "share_pct": 1.0462,
+      "cv": 2.3827,
+      "high_cv": true,
+      "new_campaign": false,
+      "horizons": {
+        "30d": {
+          "p10": 421.23,
+          "p50": 1366.87,
+          "p90": 3128.37,
+          "actual_revenue": 5521.96,
+          "actual_spend": 1001.24,
+          "roas_p10": 0.4207,
+          "roas_p50": 1.3652,
+          "roas_p90": 3.1245,
+          "roas_actual": 5.5151
+        },
+        "60d": {
+          "p10": 780.73,
+          "p50": 2476.62,
+          "p90": 5944.23,
+          "actual_revenue": 13171.61,
+          "actual_spend": 2477.67,
+          "roas_p10": 0.3151,
+          "roas_p50": 0.9996,
+          "roas_p90": 2.3991,
+          "roas_actual": 5.3161
+        },
+        "90d": {
+          "p10": 1151.38,
+          "p50": 3547.75,
+          "p90": 8432.8,
+          "actual_revenue": 23071.24,
+          "actual_spend": 4009.67,
+          "roas_p10": 0.2872,
+          "roas_p50": 0.8848,
+          "roas_p90": 2.1031,
+          "roas_actual": 5.7539
+        }
+      }
+    },
+    "Pmax_NTM_Campaign_37": {
+      "campaign_type": "PERFORMANCE_MAX",
+      "share_pct": 12.4116,
+      "cv": 1.1848,
+      "high_cv": false,
+      "new_campaign": false,
+      "horizons": {
+        "30d": {
+          "p10": 6867.23,
+          "p50": 16216.34,
+          "p90": 33631.48,
+          "actual_revenue": 21614.24,
+          "actual_spend": 3165.83,
+          "roas_p10": 2.1692,
+          "roas_p50": 5.1223,
+          "roas_p90": 10.6233,
+          "roas_actual": 6.8273
+        },
+        "60d": {
+          "p10": 12615.77,
+          "p50": 29382.26,
+          "p90": 63664.9,
+          "actual_revenue": 29421.69,
+          "actual_spend": 4538.57,
+          "roas_p10": 2.7797,
+          "roas_p50": 6.4739,
+          "roas_p90": 14.0275,
+          "roas_actual": 6.4826
+        },
+        "90d": {
+          "p10": 18398.15,
+          "p50": 42089.95,
+          "p90": 90386.24,
+          "actual_revenue": 29421.69,
+          "actual_spend": 4538.57,
+          "roas_p10": 4.0537,
+          "roas_p50": 9.2738,
+          "roas_p90": 19.9151,
+          "roas_actual": 6.4826
+        }
+      }
+    },
+    "Pmax_NTM_Campaign_41": {
+      "campaign_type": "PERFORMANCE_MAX",
+      "share_pct": 14.7899,
+      "cv": 0.0,
+      "high_cv": false,
+      "new_campaign": true,
+      "horizons": {
+        "30d": {
+          "p10": 8183.12,
+          "p50": 19323.71,
+          "p90": 40075.94,
+          "actual_revenue": 0.0,
+          "actual_spend": 0.0,
+          "roas_p10": null,
+          "roas_p50": null,
+          "roas_p90": null,
+          "roas_actual": null
+        },
+        "60d": {
+          "p10": 15033.2,
+          "p50": 35012.48,
+          "p90": 75864.36,
+          "actual_revenue": 0.0,
+          "actual_spend": 0.0,
+          "roas_p10": null,
+          "roas_p50": null,
+          "roas_p90": null,
+          "roas_actual": null
+        },
+        "90d": {
+          "p10": 21923.6,
+          "p50": 50155.23,
+          "p90": 107706.04,
+          "actual_revenue": 4067.51,
+          "actual_spend": 512.87,
+          "roas_p10": 42.7472,
+          "roas_p50": 97.7939,
+          "roas_p90": 210.0079,
+          "roas_actual": 7.9309
+        }
+      }
+    },
+    "Pmax_NTM_Campaign_42": {
+      "campaign_type": "PERFORMANCE_MAX",
+      "share_pct": 14.7899,
+      "cv": 0.0,
+      "high_cv": false,
+      "new_campaign": true,
+      "horizons": {
+        "30d": {
+          "p10": 8183.12,
+          "p50": 19323.71,
+          "p90": 40075.94,
+          "actual_revenue": 0.0,
+          "actual_spend": 0.0,
+          "roas_p10": null,
+          "roas_p50": null,
+          "roas_p90": null,
+          "roas_actual": null
+        },
+        "60d": {
+          "p10": 15033.2,
+          "p50": 35012.48,
+          "p90": 75864.36,
+          "actual_revenue": 0.0,
+          "actual_spend": 0.0,
+          "roas_p10": null,
+          "roas_p50": null,
+          "roas_p90": null,
+          "roas_actual": null
+        },
+        "90d": {
+          "p10": 21923.6,
+          "p50": 50155.23,
+          "p90": 107706.04,
+          "actual_revenue": 1533.55,
+          "actual_spend": 509.67,
+          "roas_p10": 43.0157,
+          "roas_p50": 98.4082,
+          "roas_p90": 211.327,
+          "roas_actual": 3.0089
+        }
+      }
+    },
+    "Search_NTM_Campaign_03": {
+      "campaign_type": "SEARCH",
+      "share_pct": 3.4369,
+      "cv": 1.6489,
+      "high_cv": true,
+      "new_campaign": false,
+      "horizons": {
+        "30d": {
+          "p10": 459.0,
+          "p50": 1679.83,
+          "p90": 4906.36,
+          "actual_revenue": 13678.8,
+          "actual_spend": 1021.35,
+          "roas_p10": 0.4494,
+          "roas_p50": 1.6447,
+          "roas_p90": 4.8038,
+          "roas_actual": 13.3929
+        },
+        "60d": {
+          "p10": 1232.8,
+          "p50": 4014.14,
+          "p90": 10967.92,
+          "actual_revenue": 27595.24,
+          "actual_spend": 3385.74,
+          "roas_p10": 0.3641,
+          "roas_p50": 1.1856,
+          "roas_p90": 3.2394,
+          "roas_actual": 8.1504
+        },
+        "90d": {
+          "p10": 2160.81,
+          "p50": 6401.96,
+          "p90": 16287.38,
+          "actual_revenue": 33663.5,
+          "actual_spend": 4049.46,
+          "roas_p10": 0.5336,
+          "roas_p50": 1.5809,
+          "roas_p90": 4.0221,
+          "roas_actual": 8.3131
+        }
+      }
+    },
+    "Search_NTM_Campaign_07": {
+      "campaign_type": "SEARCH",
+      "share_pct": 4.1299,
+      "cv": 0.0,
+      "high_cv": false,
+      "new_campaign": true,
+      "horizons": {
+        "30d": {
+          "p10": 796.05,
+          "p50": 2018.55,
+          "p90": 5249.48,
+          "actual_revenue": 0.0,
+          "actual_spend": 465.55,
+          "roas_p10": 1.7099,
+          "roas_p50": 4.3359,
+          "roas_p90": 11.276,
+          "roas_actual": 0.0
+        },
+        "60d": {
+          "p10": 2038.4,
+          "p50": 4823.54,
+          "p90": 11786.8,
+          "actual_revenue": 0.0,
+          "actual_spend": 465.55,
+          "roas_p10": 4.3785,
+          "roas_p50": 10.361,
+          "roas_p90": 25.3183,
+          "roas_actual": 0.0
+        },
+        "90d": {
+          "p10": 3445.9,
+          "p50": 7692.83,
+          "p90": 17591.73,
+          "actual_revenue": 0.0,
+          "actual_spend": 465.55,
+          "roas_p10": 7.4018,
+          "roas_p50": 16.5243,
+          "roas_p90": 37.7874,
+          "roas_actual": 0.0
+        }
+      }
+    },
+    "Search_NTM_Campaign_08": {
+      "campaign_type": "SEARCH",
+      "share_pct": 4.1299,
+      "cv": 0.0,
+      "high_cv": false,
+      "new_campaign": true,
+      "horizons": {
+        "30d": {
+          "p10": 796.05,
+          "p50": 2018.55,
+          "p90": 5249.48,
+          "actual_revenue": 159.43,
+          "actual_spend": 447.53,
+          "roas_p10": 1.7788,
+          "roas_p50": 4.5105,
+          "roas_p90": 11.73,
+          "roas_actual": 0.3562
+        },
+        "60d": {
+          "p10": 2038.4,
+          "p50": 4823.54,
+          "p90": 11786.8,
+          "actual_revenue": 159.43,
+          "actual_spend": 447.53,
+          "roas_p10": 4.5548,
+          "roas_p50": 10.7782,
+          "roas_p90": 26.3377,
+          "roas_actual": 0.3562
+        },
+        "90d": {
+          "p10": 3445.9,
+          "p50": 7692.83,
+          "p90": 17591.73,
+          "actual_revenue": 159.43,
+          "actual_spend": 447.53,
+          "roas_p10": 7.6999,
+          "roas_p50": 17.1897,
+          "roas_p90": 39.3089,
+          "roas_actual": 0.3562
+        }
+      }
+    },
+    "Search_NTM_Campaign_09": {
+      "campaign_type": "SEARCH",
+      "share_pct": 4.1299,
+      "cv": 0.0,
+      "high_cv": false,
+      "new_campaign": true,
+      "horizons": {
+        "30d": {
+          "p10": 796.05,
+          "p50": 2018.55,
+          "p90": 5249.48,
+          "actual_revenue": 1008.22,
+          "actual_spend": 753.28,
+          "roas_p10": 1.0568,
+          "roas_p50": 2.6797,
+          "roas_p90": 6.9688,
+          "roas_actual": 1.3384
+        },
+        "60d": {
+          "p10": 2038.4,
+          "p50": 4823.54,
+          "p90": 11786.8,
+          "actual_revenue": 4956.44,
+          "actual_spend": 2087.55,
+          "roas_p10": 0.9765,
+          "roas_p50": 2.3106,
+          "roas_p90": 5.6462,
+          "roas_actual": 2.3743
+        },
+        "90d": {
+          "p10": 3445.9,
+          "p50": 7692.83,
+          "p90": 17591.73,
+          "actual_revenue": 8740.76,
+          "actual_spend": 3100.72,
+          "roas_p10": 1.1113,
+          "roas_p50": 2.481,
+          "roas_p90": 5.6734,
+          "roas_actual": 2.8189
+        }
+      }
+    },
+    "Search_NTM_Campaign_10": {
+      "campaign_type": "SEARCH",
+      "share_pct": 4.1299,
+      "cv": 0.0,
+      "high_cv": false,
+      "new_campaign": true,
+      "horizons": {
+        "30d": {
+          "p10": 796.05,
+          "p50": 2018.55,
+          "p90": 5249.48,
+          "actual_revenue": 0.0,
+          "actual_spend": 0.0,
+          "roas_p10": null,
+          "roas_p50": null,
+          "roas_p90": null,
+          "roas_actual": null
+        },
+        "60d": {
+          "p10": 2038.4,
+          "p50": 4823.54,
+          "p90": 11786.8,
+          "actual_revenue": 0.0,
+          "actual_spend": 370.81,
+          "roas_p10": 5.4971,
+          "roas_p50": 13.0081,
+          "roas_p90": 31.7865,
+          "roas_actual": 0.0
+        },
+        "90d": {
+          "p10": 3445.9,
+          "p50": 7692.83,
+          "p90": 17591.73,
+          "actual_revenue": 248.99,
+          "actual_spend": 1229.05,
+          "roas_p10": 2.8037,
+          "roas_p50": 6.2591,
+          "roas_p90": 14.3132,
+          "roas_actual": 0.2026
+        }
+      }
+    },
+    "Search_NTM_Campaign_11": {
+      "campaign_type": "SEARCH",
+      "share_pct": 4.1299,
+      "cv": 0.0,
+      "high_cv": false,
+      "new_campaign": true,
+      "horizons": {
+        "30d": {
+          "p10": 796.05,
+          "p50": 2018.55,
+          "p90": 5249.48,
+          "actual_revenue": 0.0,
+          "actual_spend": 0.0,
+          "roas_p10": null,
+          "roas_p50": null,
+          "roas_p90": null,
+          "roas_actual": null
+        },
+        "60d": {
+          "p10": 2038.4,
+          "p50": 4823.54,
+          "p90": 11786.8,
+          "actual_revenue": 0.0,
+          "actual_spend": 0.0,
+          "roas_p10": null,
+          "roas_p50": null,
+          "roas_p90": null,
+          "roas_actual": null
+        },
+        "90d": {
+          "p10": 3445.9,
+          "p50": 7692.83,
+          "p90": 17591.73,
+          "actual_revenue": 597.61,
+          "actual_spend": 167.57,
+          "roas_p10": 20.5639,
+          "roas_p50": 45.9081,
+          "roas_p90": 104.9813,
+          "roas_actual": 3.5663
+        }
+      }
+    },
+    "Search_NTM_Campaign_13": {
+      "campaign_type": "SEARCH",
+      "share_pct": 4.1299,
+      "cv": 0.0,
+      "high_cv": false,
+      "new_campaign": true,
+      "horizons": {
+        "30d": {
+          "p10": 796.05,
+          "p50": 2018.55,
+          "p90": 5249.48,
+          "actual_revenue": 0.0,
+          "actual_spend": 0.0,
+          "roas_p10": null,
+          "roas_p50": null,
+          "roas_p90": null,
+          "roas_actual": null
+        },
+        "60d": {
+          "p10": 2038.4,
+          "p50": 4823.54,
+          "p90": 11786.8,
+          "actual_revenue": 0.0,
+          "actual_spend": 0.0,
+          "roas_p10": null,
+          "roas_p50": null,
+          "roas_p90": null,
+          "roas_actual": null
+        },
+        "90d": {
+          "p10": 3445.9,
+          "p50": 7692.83,
+          "p90": 17591.73,
+          "actual_revenue": 0.0,
+          "actual_spend": 139.76,
+          "roas_p10": 24.6564,
+          "roas_p50": 55.0444,
+          "roas_p90": 125.8739,
+          "roas_actual": 0.0
+        }
+      }
+    },
+    "Search_NTM_Campaign_14": {
+      "campaign_type": "SEARCH",
+      "share_pct": 4.1299,
+      "cv": 0.0,
+      "high_cv": false,
+      "new_campaign": true,
+      "horizons": {
+        "30d": {
+          "p10": 796.05,
+          "p50": 2018.55,
+          "p90": 5249.48,
+          "actual_revenue": 0.0,
+          "actual_spend": 0.0,
+          "roas_p10": null,
+          "roas_p50": null,
+          "roas_p90": null,
+          "roas_actual": null
+        },
+        "60d": {
+          "p10": 2038.4,
+          "p50": 4823.54,
+          "p90": 11786.8,
+          "actual_revenue": 0.0,
+          "actual_spend": 0.0,
+          "roas_p10": null,
+          "roas_p50": null,
+          "roas_p90": null,
+          "roas_actual": null
+        },
+        "90d": {
+          "p10": 3445.9,
+          "p50": 7692.83,
+          "p90": 17591.73,
+          "actual_revenue": 0.0,
+          "actual_spend": 439.34,
+          "roas_p10": 7.8433,
+          "roas_p50": 17.5099,
+          "roas_p90": 40.0411,
+          "roas_actual": 0.0
+        }
+      }
+    },
+    "Search_NTM_Campaign_15": {
+      "campaign_type": "SEARCH",
+      "share_pct": 4.1299,
+      "cv": 0.0,
+      "high_cv": false,
+      "new_campaign": true,
+      "horizons": {
+        "30d": {
+          "p10": 796.05,
+          "p50": 2018.55,
+          "p90": 5249.48,
+          "actual_revenue": 0.0,
+          "actual_spend": 0.0,
+          "roas_p10": null,
+          "roas_p50": null,
+          "roas_p90": null,
+          "roas_actual": null
+        },
+        "60d": {
+          "p10": 2038.4,
+          "p50": 4823.54,
+          "p90": 11786.8,
+          "actual_revenue": 0.0,
+          "actual_spend": 0.0,
+          "roas_p10": null,
+          "roas_p50": null,
+          "roas_p90": null,
+          "roas_actual": null
+        },
+        "90d": {
+          "p10": 3445.9,
+          "p50": 7692.83,
+          "p90": 17591.73,
+          "actual_revenue": 0.0,
+          "actual_spend": 777.73,
+          "roas_p10": 4.4307,
+          "roas_p50": 9.8914,
+          "roas_p90": 22.6194,
+          "roas_actual": 0.0
+        }
+      }
+    },
+    "Search_NTM_Campaign_16": {
+      "campaign_type": "SEARCH",
+      "share_pct": 4.1299,
+      "cv": 0.0,
+      "high_cv": false,
+      "new_campaign": true,
+      "horizons": {
+        "30d": {
+          "p10": 796.05,
+          "p50": 2018.55,
+          "p90": 5249.48,
+          "actual_revenue": 0.0,
+          "actual_spend": 0.0,
+          "roas_p10": null,
+          "roas_p50": null,
+          "roas_p90": null,
+          "roas_actual": null
+        },
+        "60d": {
+          "p10": 2038.4,
+          "p50": 4823.54,
+          "p90": 11786.8,
+          "actual_revenue": 0.0,
+          "actual_spend": 0.0,
+          "roas_p10": null,
+          "roas_p50": null,
+          "roas_p90": null,
+          "roas_actual": null
+        },
+        "90d": {
+          "p10": 3445.9,
+          "p50": 7692.83,
+          "p90": 17591.73,
+          "actual_revenue": 0.0,
+          "actual_spend": 43.28,
+          "roas_p10": 79.6215,
+          "roas_p50": 177.752,
+          "roas_p90": 406.4777,
+          "roas_actual": 0.0
+        }
+      }
+    },
+    "Search_NTM_Campaign_17": {
+      "campaign_type": "SEARCH",
+      "share_pct": 4.1299,
+      "cv": 0.0,
+      "high_cv": false,
+      "new_campaign": true,
+      "horizons": {
+        "30d": {
+          "p10": 796.05,
+          "p50": 2018.55,
+          "p90": 5249.48,
+          "actual_revenue": 0.0,
+          "actual_spend": 0.0,
+          "roas_p10": null,
+          "roas_p50": null,
+          "roas_p90": null,
+          "roas_actual": null
+        },
+        "60d": {
+          "p10": 2038.4,
+          "p50": 4823.54,
+          "p90": 11786.8,
+          "actual_revenue": 0.0,
+          "actual_spend": 0.0,
+          "roas_p10": null,
+          "roas_p50": null,
+          "roas_p90": null,
+          "roas_actual": null
+        },
+        "90d": {
+          "p10": 3445.9,
+          "p50": 7692.83,
+          "p90": 17591.73,
+          "actual_revenue": 0.0,
+          "actual_spend": 601.4,
+          "roas_p10": 5.7298,
+          "roas_p50": 12.7915,
+          "roas_p90": 29.2512,
+          "roas_actual": 0.0
+        }
+      }
+    },
+    "Search_TM_Campaign_01": {
+      "campaign_type": "SEARCH",
+      "share_pct": 19.5252,
+      "cv": 1.5703,
+      "high_cv": true,
+      "new_campaign": false,
+      "horizons": {
+        "30d": {
+          "p10": 2607.63,
+          "p50": 9543.29,
+          "p90": 27873.51,
+          "actual_revenue": 14582.08,
+          "actual_spend": 1483.73,
+          "roas_p10": 1.7575,
+          "roas_p50": 6.432,
+          "roas_p90": 18.7861,
+          "roas_actual": 9.828
+        },
+        "60d": {
+          "p10": 7003.65,
+          "p50": 22804.69,
+          "p90": 62309.77,
+          "actual_revenue": 47679.78,
+          "actual_spend": 4843.08,
+          "roas_p10": 1.4461,
+          "roas_p50": 4.7087,
+          "roas_p90": 12.8657,
+          "roas_actual": 9.8449
+        },
+        "90d": {
+          "p10": 12275.77,
+          "p50": 36370.13,
+          "p90": 92530.1,
+          "actual_revenue": 82770.8,
+          "actual_spend": 9707.08,
+          "roas_p10": 1.2646,
+          "roas_p50": 3.7468,
+          "roas_p90": 9.5322,
+          "roas_actual": 8.5269
+        }
+      }
+    },
+    "Search_TM_Campaign_02": {
+      "campaign_type": "SEARCH",
+      "share_pct": 3.2034,
+      "cv": 3.1148,
+      "high_cv": true,
+      "new_campaign": false,
+      "horizons": {
+        "30d": {
+          "p10": 427.82,
+          "p50": 1565.72,
+          "p90": 4573.08,
+          "actual_revenue": 11833.18,
+          "actual_spend": 975.74,
+          "roas_p10": 0.4385,
+          "roas_p50": 1.6047,
+          "roas_p90": 4.6868,
+          "roas_actual": 12.1274
+        },
+        "60d": {
+          "p10": 1149.06,
+          "p50": 3741.46,
+          "p90": 10222.89,
+          "actual_revenue": 34711.46,
+          "actual_spend": 3781.66,
+          "roas_p10": 0.3039,
+          "roas_p50": 0.9894,
+          "roas_p90": 2.7033,
+          "roas_actual": 9.1789
+        },
+        "90d": {
+          "p10": 2014.03,
+          "p50": 5967.09,
+          "p90": 15181.0,
+          "actual_revenue": 53756.22,
+          "actual_spend": 7179.34,
+          "roas_p10": 0.2805,
+          "roas_p50": 0.8311,
+          "roas_p90": 2.1145,
+          "roas_actual": 7.4876
+        }
+      }
+    },
+    "Search_TM_Campaign_03": {
+      "campaign_type": "SEARCH",
+      "share_pct": 4.3903,
+      "cv": 2.1763,
+      "high_cv": true,
+      "new_campaign": false,
+      "horizons": {
+        "30d": {
+          "p10": 586.33,
+          "p50": 2145.83,
+          "p90": 6267.43,
+          "actual_revenue": 13714.37,
+          "actual_spend": 840.82,
+          "roas_p10": 0.6973,
+          "roas_p50": 2.5521,
+          "roas_p90": 7.4539,
+          "roas_actual": 16.3107
+        },
+        "60d": {
+          "p10": 1574.79,
+          "p50": 5127.69,
+          "p90": 14010.51,
+          "actual_revenue": 25919.77,
+          "actual_spend": 3163.02,
+          "roas_p10": 0.4979,
+          "roas_p50": 1.6211,
+          "roas_p90": 4.4295,
+          "roas_actual": 8.1946
+        },
+        "90d": {
+          "p10": 2760.24,
+          "p50": 8177.92,
+          "p90": 20805.64,
+          "actual_revenue": 41375.93,
+          "actual_spend": 6082.07,
+          "roas_p10": 0.4538,
+          "roas_p50": 1.3446,
+          "roas_p90": 3.4208,
+          "roas_actual": 6.8029
+        }
+      }
+    },
+    "Search_TM_Campaign_04": {
+      "campaign_type": "SEARCH",
+      "share_pct": 28.1454,
+      "cv": 2.2369,
+      "high_cv": true,
+      "new_campaign": false,
+      "horizons": {
+        "30d": {
+          "p10": 3758.87,
+          "p50": 13756.56,
+          "p90": 40179.39,
+          "actual_revenue": 24537.6,
+          "actual_spend": 4572.13,
+          "roas_p10": 0.8221,
+          "roas_p50": 3.0088,
+          "roas_p90": 8.7879,
+          "roas_actual": 5.3668
+        },
+        "60d": {
+          "p10": 10095.7,
+          "p50": 32872.74,
+          "p90": 89818.93,
+          "actual_revenue": 34771.29,
+          "actual_spend": 6050.2,
+          "roas_p10": 1.6687,
+          "roas_p50": 5.4333,
+          "roas_p90": 14.8456,
+          "roas_actual": 5.7471
+        },
+        "90d": {
+          "p10": 17695.41,
+          "p50": 52427.2,
+          "p90": 133381.25,
+          "actual_revenue": 34771.29,
+          "actual_spend": 6050.2,
+          "roas_p10": 2.9248,
+          "roas_p50": 8.6654,
+          "roas_p90": 22.0457,
+          "roas_actual": 5.7471
+        }
+      }
+    },
+    "Shopping_NTM_Campaign_01": {
+      "campaign_type": "SHOPPING",
+      "share_pct": 60.0,
+      "cv": 1.6915,
+      "high_cv": true,
+      "new_campaign": false,
+      "horizons": {
+        "30d": {
+          "p10": 3903.18,
+          "p50": 14075.55,
+          "p90": 30967.19,
+          "actual_revenue": 53853.66,
+          "actual_spend": 1626.81,
+          "roas_p10": 2.3993,
+          "roas_p50": 8.6522,
+          "roas_p90": 19.0355,
+          "roas_actual": 33.1038
+        },
+        "60d": {
+          "p10": 32110.43,
+          "p50": 74081.93,
+          "p90": 115253.18,
+          "actual_revenue": 167193.61,
+          "actual_spend": 17723.52,
+          "roas_p10": 1.8117,
+          "roas_p50": 4.1799,
+          "roas_p90": 6.5028,
+          "roas_actual": 9.4334
+        },
+        "90d": {
+          "p10": 52071.12,
+          "p50": 119430.66,
+          "p90": 180076.63,
+          "actual_revenue": 261860.41,
+          "actual_spend": 28063.41,
+          "roas_p10": 1.8555,
+          "roas_p50": 4.2557,
+          "roas_p90": 6.4168,
+          "roas_actual": 9.331
+        }
+      }
+    },
+    "Shopping_NTM_Campaign_02": {
+      "campaign_type": "SHOPPING",
+      "share_pct": 20.0,
+      "cv": 0.0,
+      "high_cv": false,
+      "new_campaign": true,
+      "horizons": {
+        "30d": {
+          "p10": 1866.19,
+          "p50": 4691.85,
+          "p90": 9383.97,
+          "actual_revenue": 0.0,
+          "actual_spend": 0.0,
+          "roas_p10": null,
+          "roas_p50": null,
+          "roas_p90": null,
+          "roas_actual": null
+        },
+        "60d": {
+          "p10": 13035.23,
+          "p50": 24693.98,
+          "p90": 36130.44,
+          "actual_revenue": 0.0,
+          "actual_spend": 0.0,
+          "roas_p10": null,
+          "roas_p50": null,
+          "roas_p90": null,
+          "roas_actual": null
+        },
+        "90d": {
+          "p10": 21099.24,
+          "p50": 39810.22,
+          "p90": 56656.32,
+          "actual_revenue": 0.0,
+          "actual_spend": 104.89,
+          "roas_p10": 201.1558,
+          "roas_p50": 379.5426,
+          "roas_p90": 540.1499,
+          "roas_actual": 0.0
+        }
+      }
+    },
+    "Shopping_NTM_Campaign_03": {
+      "campaign_type": "SHOPPING",
+      "share_pct": 20.0,
+      "cv": 0.0,
+      "high_cv": false,
+      "new_campaign": true,
+      "horizons": {
+        "30d": {
+          "p10": 1866.19,
+          "p50": 4691.85,
+          "p90": 9383.97,
+          "actual_revenue": 0.0,
+          "actual_spend": 0.0,
+          "roas_p10": null,
+          "roas_p50": null,
+          "roas_p90": null,
+          "roas_actual": null
+        },
+        "60d": {
+          "p10": 13035.23,
+          "p50": 24693.98,
+          "p90": 36130.44,
+          "actual_revenue": 0.0,
+          "actual_spend": 0.0,
+          "roas_p10": null,
+          "roas_p50": null,
+          "roas_p90": null,
+          "roas_actual": null
+        },
+        "90d": {
+          "p10": 21099.24,
+          "p50": 39810.22,
+          "p90": 56656.32,
+          "actual_revenue": 620.57,
+          "actual_spend": 112.34,
+          "roas_p10": 187.8159,
+          "roas_p50": 354.3726,
+          "roas_p90": 504.329,
+          "roas_actual": 5.524
+        }
+      }
+    }
+  },
+  "meta": {
+    "Prospecting_Brand_Campaign_01": {
+      "campaign_type": "Prospecting_Brand",
+      "share_pct": 70.106,
+      "cv": 1.0535,
+      "high_cv": false,
+      "new_campaign": false,
+      "horizons": {
+        "30d": {
+          "p10": 5410.44,
+          "p50": 18958.85,
+          "p90": 70464.7,
+          "actual_revenue": 14577.0,
+          "actual_spend": 2452.52,
+          "roas_p10": 2.2061,
+          "roas_p50": 7.7304,
+          "roas_p90": 28.7316,
+          "roas_actual": 5.9437
+        },
+        "60d": {
+          "p10": 9078.43,
+          "p50": 31375.28,
+          "p90": 127430.55,
+          "actual_revenue": 24928.09,
+          "actual_spend": 3915.09,
+          "roas_p10": 2.3188,
+          "roas_p50": 8.0139,
+          "roas_p90": 32.5486,
+          "roas_actual": 6.3672
+        },
+        "90d": {
+          "p10": 13543.15,
+          "p50": 42385.09,
+          "p90": 206228.32,
+          "actual_revenue": 33926.42,
+          "actual_spend": 6414.05,
+          "roas_p10": 2.1115,
+          "roas_p50": 6.6082,
+          "roas_p90": 32.1526,
+          "roas_actual": 5.2894
+        }
+      }
+    },
+    "Prospecting_Brand_Campaign_02": {
+      "campaign_type": "Prospecting_Brand",
+      "share_pct": 29.894,
+      "cv": 2.3507,
+      "high_cv": true,
+      "new_campaign": false,
+      "horizons": {
+        "30d": {
+          "p10": 1151.63,
+          "p50": 8084.27,
+          "p90": 34439.5,
+          "actual_revenue": 24725.47,
+          "actual_spend": 2675.18,
+          "roas_p10": 0.4305,
+          "roas_p50": 3.022,
+          "roas_p90": 12.8737,
+          "roas_actual": 9.2425
+        },
+        "60d": {
+          "p10": 1975.25,
+          "p50": 13378.78,
+          "p90": 62529.68,
+          "actual_revenue": 40010.86,
+          "actual_spend": 4157.53,
+          "roas_p10": 0.4751,
+          "roas_p50": 3.218,
+          "roas_p90": 15.0401,
+          "roas_actual": 9.6237
+        },
+        "90d": {
+          "p10": 3320.87,
+          "p50": 18073.49,
+          "p90": 101911.08,
+          "actual_revenue": 54494.79,
+          "actual_spend": 6782.21,
+          "roas_p10": 0.4896,
+          "roas_p50": 2.6648,
+          "roas_p90": 15.0262,
+          "roas_actual": 8.035
+        }
+      }
+    },
+    "Remarketing_Brand_Campaign_01": {
+      "campaign_type": "Remarketing_Brand",
+      "share_pct": 50.0,
+      "cv": 0.0,
+      "high_cv": false,
+      "new_campaign": true,
+      "horizons": {
+        "90d": {
+          "p10": 596.23,
+          "p50": 217.24,
+          "p90": 9501.11,
+          "actual_revenue": 940.91,
+          "actual_spend": 305.5,
+          "roas_p10": 1.9517,
+          "roas_p50": 0.7111,
+          "roas_p90": 31.1002,
+          "roas_actual": 3.0799
+        }
+      }
+    },
+    "Remarketing_Brand_Campaign_02": {
+      "campaign_type": "Remarketing_Brand",
+      "share_pct": 50.0,
+      "cv": 0.0,
+      "high_cv": false,
+      "new_campaign": true,
+      "horizons": {
+        "90d": {
+          "p10": 596.23,
+          "p50": 217.24,
+          "p90": 9501.11,
+          "actual_revenue": 879.48,
+          "actual_spend": 217.59,
+          "roas_p10": 2.7402,
+          "roas_p50": 0.9984,
+          "roas_p90": 43.6652,
+          "roas_actual": 4.0419
+        }
+      }
+    },
+    "Remarketing_DPA_Campaign_01": {
+      "campaign_type": "Remarketing_DPA",
+      "share_pct": 100.0,
+      "cv": 1.5511,
+      "high_cv": true,
+      "new_campaign": false,
+      "horizons": {
+        "30d": {
+          "p10": 8777.09,
+          "p50": 2419.61,
+          "p90": 120130.08,
+          "actual_revenue": 2552.8,
+          "actual_spend": 774.98,
+          "roas_p10": 11.3256,
+          "roas_p50": 3.1222,
+          "roas_p90": 155.0106,
+          "roas_actual": 3.294
+        },
+        "60d": {
+          "p10": 14226.94,
+          "p50": 6562.79,
+          "p90": 216809.54,
+          "actual_revenue": 9892.5,
+          "actual_spend": 2080.06,
+          "roas_p10": 6.8397,
+          "roas_p50": 3.1551,
+          "roas_p90": 104.2324,
+          "roas_actual": 4.7559
+        },
+        "90d": {
+          "p10": 20259.14,
+          "p50": 14612.92,
+          "p90": 350077.18,
+          "actual_revenue": 27987.94,
+          "actual_spend": 4667.55,
+          "roas_p10": 4.3404,
+          "roas_p50": 3.1307,
+          "roas_p90": 75.0023,
+          "roas_actual": 5.9963
+        }
+      }
+    }
+  }
+}

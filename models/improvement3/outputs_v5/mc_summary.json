@@ -1,0 +1,278 @@
+{
+  "revenue": [
+    {
+      "channel": "Google",
+      "horizon": "30d",
+      "actual_revenue": 307972.1,
+      "p10_revenue": 315892.1,
+      "p50_revenue": 281210.8,
+      "p90_revenue": 412741.2,
+      "WAPE_pct": 8.69
+    },
+    {
+      "channel": "Meta",
+      "horizon": "30d",
+      "actual_revenue": 41855.3,
+      "p10_revenue": 38500.7,
+      "p50_revenue": 33131.1,
+      "p90_revenue": 60687.6,
+      "WAPE_pct": 20.84
+    },
+    {
+      "channel": "Bing",
+      "horizon": "30d",
+      "actual_revenue": 305.9,
+      "p10_revenue": 856.9,
+      "p50_revenue": 1056.7,
+      "p90_revenue": 2058.9,
+      "WAPE_pct": 245.49
+    },
+    {
+      "channel": "Blended",
+      "horizon": "30d",
+      "actual_revenue": 350133.3,
+      "p10_revenue": 363929.2,
+      "p50_revenue": 315398.6,
+      "p90_revenue": 463783.6,
+      "WAPE_pct": 9.92
+    },
+    {
+      "channel": "Google",
+      "horizon": "60d",
+      "actual_revenue": 647031.2,
+      "p10_revenue": 663245.8,
+      "p50_revenue": 620287.5,
+      "p90_revenue": 793696.9,
+      "WAPE_pct": 4.13
+    },
+    {
+      "channel": "Meta",
+      "horizon": "60d",
+      "actual_revenue": 74831.5,
+      "p10_revenue": 82032.4,
+      "p50_revenue": 60240.5,
+      "p90_revenue": 122077.3,
+      "WAPE_pct": 19.5
+    },
+    {
+      "channel": "Bing",
+      "horizon": "60d",
+      "actual_revenue": 4609.9,
+      "p10_revenue": 3928.2,
+      "p50_revenue": 2075.0,
+      "p90_revenue": 6449.9,
+      "WAPE_pct": 54.99
+    },
+    {
+      "channel": "Blended",
+      "horizon": "60d",
+      "actual_revenue": 726472.6,
+      "p10_revenue": 766052.5,
+      "p50_revenue": 682603.0,
+      "p90_revenue": 905006.0,
+      "WAPE_pct": 6.04
+    },
+    {
+      "channel": "Google",
+      "horizon": "90d",
+      "actual_revenue": 940329.7,
+      "p10_revenue": 977462.1,
+      "p50_revenue": 931153.8,
+      "p90_revenue": 1120516.1,
+      "WAPE_pct": 0.98
+    },
+    {
+      "channel": "Meta",
+      "horizon": "90d",
+      "actual_revenue": 118145.5,
+      "p10_revenue": 143730.8,
+      "p50_revenue": 89204.5,
+      "p90_revenue": 218401.2,
+      "WAPE_pct": 24.5
+    },
+    {
+      "channel": "Bing",
+      "horizon": "90d",
+      "actual_revenue": 10714.6,
+      "p10_revenue": 8827.1,
+      "p50_revenue": 3089.3,
+      "p90_revenue": 13006.4,
+      "WAPE_pct": 71.17
+    },
+    {
+      "channel": "Blended",
+      "horizon": "90d",
+      "actual_revenue": 1069189.7,
+      "p10_revenue": 1157475.9,
+      "p50_revenue": 1023447.7,
+      "p90_revenue": 1321674.7,
+      "WAPE_pct": 4.28
+    }
+  ],
+  "roas": [
+    {
+      "channel": "Google",
+      "horizon": "30d",
+      "actual_spend": 41698.6,
+      "actual_ROAS": 7.386,
+      "p10_ROAS": 7.576,
+      "p50_ROAS": 6.744,
+      "p90_ROAS": 9.898
+    },
+    {
+      "channel": "Meta",
+      "horizon": "30d",
+      "actual_spend": 5902.7,
+      "actual_ROAS": 7.091,
+      "p10_ROAS": 6.523,
+      "p50_ROAS": 5.613,
+      "p90_ROAS": 10.281
+    },
+    {
+      "channel": "Bing",
+      "horizon": "30d",
+      "actual_spend": 842.7,
+      "actual_ROAS": 0.363,
+      "p10_ROAS": 1.017,
+      "p50_ROAS": 1.254,
+      "p90_ROAS": 2.443
+    },
+    {
+      "channel": "Blended",
+      "horizon": "30d",
+      "actual_spend": 48444.0,
+      "actual_ROAS": 7.228,
+      "p10_ROAS": 7.512,
+      "p50_ROAS": 6.511,
+      "p90_ROAS": 9.574
+    },
+    {
+      "channel": "Google",
+      "horizon": "60d",
+      "actual_spend": 101425.6,
+      "actual_ROAS": 6.379,
+      "p10_ROAS": 6.539,
+      "p50_ROAS": 6.116,
+      "p90_ROAS": 7.825
+    },
+    {
+      "channel": "Meta",
+      "horizon": "60d",
+      "actual_spend": 10152.7,
+      "actual_ROAS": 7.371,
+      "p10_ROAS": 8.08,
+      "p50_ROAS": 5.933,
+      "p90_ROAS": 12.024
+    },
+    {
+      "channel": "Bing",
+      "horizon": "60d",
+      "actual_spend": 5046.0,
+      "actual_ROAS": 0.914,
+      "p10_ROAS": 0.778,
+      "p50_ROAS": 0.411,
+      "p90_ROAS": 1.278
+    },
+    {
+      "channel": "Blended",
+      "horizon": "60d",
+      "actual_spend": 116624.3,
+      "actual_ROAS": 6.229,
+      "p10_ROAS": 6.569,
+      "p50_ROAS": 5.853,
+      "p90_ROAS": 7.76
+    },
+    {
+      "channel": "Google",
+      "horizon": "90d",
+      "actual_spend": 157747.3,
+      "actual_ROAS": 5.961,
+      "p10_ROAS": 6.196,
+      "p50_ROAS": 5.903,
+      "p90_ROAS": 7.103
+    },
+    {
+      "channel": "Meta",
+      "horizon": "90d",
+      "actual_spend": 18276.1,
+      "actual_ROAS": 6.464,
+      "p10_ROAS": 7.864,
+      "p50_ROAS": 4.881,
+      "p90_ROAS": 11.95
+    },
+    {
+      "channel": "Bing",
+      "horizon": "90d",
+      "actual_spend": 8749.4,
+      "actual_ROAS": 1.225,
+      "p10_ROAS": 1.009,
+      "p50_ROAS": 0.353,
+      "p90_ROAS": 1.487
+    },
+    {
+      "channel": "Blended",
+      "horizon": "90d",
+      "actual_spend": 184772.8,
+      "actual_ROAS": 5.787,
+      "p10_ROAS": 6.264,
+      "p50_ROAS": 5.539,
+      "p90_ROAS": 7.153
+    }
+  ],
+  "contribution": [
+    {
+      "horizon": "30d",
+      "channel": "Google",
+      "p50_revenue": 281210.8,
+      "share_pct": 89.2
+    },
+    {
+      "horizon": "30d",
+      "channel": "Meta",
+      "p50_revenue": 33131.1,
+      "share_pct": 10.5
+    },
+    {
+      "horizon": "30d",
+      "channel": "Bing",
+      "p50_revenue": 1056.7,
+      "share_pct": 0.3
+    },
+    {
+      "horizon": "60d",
+      "channel": "Google",
+      "p50_revenue": 620287.5,
+      "share_pct": 90.9
+    },
+    {
+      "horizon": "60d",
+      "channel": "Meta",
+      "p50_revenue": 60240.5,
+      "share_pct": 8.8
+    },
+    {
+      "horizon": "60d",
+      "channel": "Bing",
+      "p50_revenue": 2075.0,
+      "share_pct": 0.3
+    },
+    {
+      "horizon": "90d",
+      "channel": "Google",
+      "p50_revenue": 931153.8,
+      "share_pct": 91.0
+    },
+    {
+      "horizon": "90d",
+      "channel": "Meta",
+      "p50_revenue": 89204.5,
+      "share_pct": 8.7
+    },
+    {
+      "horizon": "90d",
+      "channel": "Bing",
+      "p50_revenue": 3089.3,
+      "share_pct": 0.3
+    }
+  ]
+}

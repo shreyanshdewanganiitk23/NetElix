@@ -1,0 +1,15 @@
+{
+  "w_ets": 0.12,
+  "w_xgb": 0.88,
+  "val_wape": 68.4319739214729,
+  "sparse_types_routed_tsb": [
+    "Generic_Brand"
+  ],
+  "alpha_lo": 0.04,
+  "alpha_hi": 0.12,
+  "conformal_q_lo": 156.8422769537816,
+  "conformal_q_hi": -401.61356972442934,
+  "val_coverage": 0.8333333333333334,
+  "test_coverage": 82.22222222222221,
+  "test_crps": 323.0358522801292
+}

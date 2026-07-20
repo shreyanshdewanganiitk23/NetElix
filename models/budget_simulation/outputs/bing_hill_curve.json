@@ -1,0 +1,96 @@
+{
+  "channel": "bing",
+  "form": "hill_s1",
+  "method": "raw_data_decile_fit_anchored",
+  "identification_caveat": "Fitted to observational (date, spend, revenue) pairs. Spend correlates with latent demand over time (seasonality), so K may be underestimated (saturation overstated). Use sweep-based Hill for production.",
+  "Vmax_raw": 559.8533921794589,
+  "Vmax_anchored": 3091.4698053777574,
+  "K": 6.99525000000002,
+  "r2_deciles": 0.15974747403734124,
+  "R2_MIN_RAW": 0.7,
+  "fit_accepted": false,
+  "K_at_bound": true,
+  "K_stderr": 6.18968162551138,
+  "spend_1x": 8749.0,
+  "rev_1x": 3089.0,
+  "elasticity_1x": 0.0007989097527205739,
+  "marginal_roi_1x": 0.0002820702052981887,
+  "n_active_days": 393,
+  "n_deciles": 10,
+  "decile_spend_range": [
+    6.99525,
+    152.584
+  ],
+  "deciles": [
+    {
+      "decile": 0,
+      "n": 40,
+      "spend_mean": 7.0,
+      "rev_mean": 238.02,
+      "roas": 34.03
+    },
+    {
+      "decile": 1,
+      "n": 39,
+      "spend_mean": 10.99,
+      "rev_mean": 292.12,
+      "roas": 26.57
+    },
+    {
+      "decile": 2,
+      "n": 39,
+      "spend_mean": 16.79,
+      "rev_mean": 435.98,
+      "roas": 25.97
+    },
+    {
+      "decile": 3,
+      "n": 39,
+      "spend_mean": 22.96,
+      "rev_mean": 647.26,
+      "roas": 28.19
+    },
+    {
+      "decile": 4,
+      "n": 40,
+      "spend_mean": 27.85,
+      "rev_mean": 464.66,
+      "roas": 16.69
+    },
+    {
+      "decile": 5,
+      "n": 39,
+      "spend_mean": 32.82,
+      "rev_mean": 464.24,
+      "roas": 14.14
+    },
+    {
+      "decile": 6,
+      "n": 39,
+      "spend_mean": 39.63,
+      "rev_mean": 494.48,
+      "roas": 12.48
+    },
+    {
+      "decile": 7,
+      "n": 39,
+      "spend_mean": 47.54,
+      "rev_mean": 634.36,
+      "roas": 13.34
+    },
+    {
+      "decile": 8,
+      "n": 39,
+      "spend_mean": 59.83,
+      "rev_mean": 437.62,
+      "roas": 7.31
+    },
+    {
+      "decile": 9,
+      "n": 40,
+      "spend_mean": 152.58,
+      "rev_mean": 277.11,
+      "roas": 1.82
+    }
+  ]
+}

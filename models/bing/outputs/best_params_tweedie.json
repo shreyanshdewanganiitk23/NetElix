@@ -1,0 +1,10 @@
+{
+  "tweedie_variance_power": 1.633223443216922,
+  "eta": 0.025778153919300405,
+  "max_depth": 5,
+  "min_child_weight": 24,
+  "subsample": 0.9502654386440308,
+  "colsample_bytree": 0.8180984496156605,
+  "alpha": 1.433985504423099,
+  "lambda": 0.17567434259697484
+}

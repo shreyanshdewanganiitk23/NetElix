@@ -1,0 +1,228 @@
+{
+  "horizon": "90d",
+  "val_end": "2026-03-07",
+  "scenarios": [
+    {
+      "label": "Baseline",
+      "scenario": "baseline",
+      "total_spend": 184884.0,
+      "total_revenue": 1021556.0,
+      "blended_roas": 5.525,
+      "revenue_lift_pct": 0.0,
+      "spend_delta_pct": 0.0,
+      "lift_per_extra_rupee": null,
+      "converged": true,
+      "channels": [
+        {
+          "channel": "google",
+          "spend": 157747.0,
+          "revenue": 923495.0,
+          "roas": 5.854,
+          "delta_pct": 0.0,
+          "bound_pinned": false
+        },
+        {
+          "channel": "meta",
+          "spend": 18387.0,
+          "revenue": 94971.0,
+          "roas": 5.165,
+          "delta_pct": 0.0,
+          "bound_pinned": false
+        },
+        {
+          "channel": "bing",
+          "spend": 8750.0,
+          "revenue": 3090.0,
+          "roas": 0.353,
+          "delta_pct": 0.0,
+          "bound_pinned": false
+        }
+      ]
+    },
+    {
+      "label": "max_response 1.0x",
+      "scenario": "max_response_1.0x",
+      "total_spend": 184772.0,
+      "total_revenue": 1042146.0,
+      "blended_roas": 5.64,
+      "revenue_lift_pct": 2.02,
+      "spend_delta_pct": -0.1,
+      "lift_per_extra_rupee": null,
+      "converged": false,
+      "channels": [
+        {
+          "channel": "google",
+          "spend": 167544.0,
+          "revenue": 970623.0,
+          "roas": 5.793,
+          "delta_pct": 6.2,
+          "bound_pinned": false
+        },
+        {
+          "channel": "meta",
+          "spend": 12853.0,
+          "revenue": 69979.0,
+          "roas": 5.445,
+          "delta_pct": -29.7,
+          "bound_pinned": false
+        },
+        {
+          "channel": "bing",
+          "spend": 4374.0,
+          "revenue": 1545.0,
+          "roas": 0.353,
+          "delta_pct": -50.0,
+          "bound_pinned": true
+        }
+      ]
+    },
+    {
+      "label": "max_response 1.2x",
+      "scenario": "max_response_1.2x",
+      "total_spend": 221726.0,
+      "total_revenue": 1212032.0,
+      "blended_roas": 5.466,
+      "revenue_lift_pct": 18.65,
+      "spend_delta_pct": 19.9,
+      "lift_per_extra_rupee": 5.17,
+      "converged": true,
+      "channels": [
+        {
+          "channel": "google",
+          "spend": 200791.0,
+          "revenue": 1123474.0,
+          "roas": 5.595,
+          "delta_pct": 27.3,
+          "bound_pinned": false
+        },
+        {
+          "channel": "meta",
+          "spend": 16561.0,
+          "revenue": 87014.0,
+          "roas": 5.254,
+          "delta_pct": -9.4,
+          "bound_pinned": false
+        },
+        {
+          "channel": "bing",
+          "spend": 4374.0,
+          "revenue": 1545.0,
+          "roas": 0.353,
+          "delta_pct": -50.0,
+          "bound_pinned": true
+        }
+      ]
+    },
+    {
+      "label": "max_response 0.8x",
+      "scenario": "max_response_0.8x",
+      "total_spend": 147818.0,
+      "total_revenue": 859765.0,
+      "blended_roas": 5.816,
+      "revenue_lift_pct": -15.84,
+      "spend_delta_pct": -20.0,
+      "lift_per_extra_rupee": null,
+      "converged": true,
+      "channels": [
+        {
+          "channel": "google",
+          "spend": 134305.0,
+          "revenue": 806594.0,
+          "roas": 6.006,
+          "delta_pct": -14.9,
+          "bound_pinned": false
+        },
+        {
+          "channel": "meta",
+          "spend": 9138.0,
+          "revenue": 51627.0,
+          "roas": 5.65,
+          "delta_pct": -50.0,
+          "bound_pinned": true
+        },
+        {
+          "channel": "bing",
+          "spend": 4374.0,
+          "revenue": 1545.0,
+          "roas": 0.353,
+          "delta_pct": -50.0,
+          "bound_pinned": true
+        }
+      ]
+    },
+    {
+      "label": "target_roas \u03c4=5.0",
+      "scenario": "target_roas_tau5.0",
+      "total_spend": 329169.0,
+      "total_revenue": 1645847.0,
+      "blended_roas": 5.0,
+      "revenue_lift_pct": 61.11,
+      "spend_delta_pct": 78.0,
+      "lift_per_extra_rupee": 4.3268,
+      "converged": true,
+      "channels": [
+        {
+          "channel": "google",
+          "spend": 297759.0,
+          "revenue": 1515028.0,
+          "roas": 5.088,
+          "delta_pct": 88.8,
+          "bound_pinned": false
+        },
+        {
+          "channel": "meta",
+          "spend": 27036.0,
+          "revenue": 129274.0,
+          "roas": 4.782,
+          "delta_pct": 47.9,
+          "bound_pinned": false
+        },
+        {
+          "channel": "bing",
+          "spend": 4374.0,
+          "revenue": 1545.0,
+          "roas": 0.353,
+          "delta_pct": -50.0,
+          "bound_pinned": true
+        }
+      ]
+    },
+    {
+      "label": "target_roas \u03c4=6.0",
+      "scenario": "target_roas_tau6.0",
+      "total_spend": 104612.0,
+      "total_revenue": 627671.0,
+      "blended_roas": 6.0,
+      "revenue_lift_pct": -38.56,
+      "spend_delta_pct": -43.4,
+      "lift_per_extra_rupee": null,
+      "converged": true,
+      "channels": [
+        {
+          "channel": "google",
+          "spend": 91099.0,
+          "revenue": 574499.0,
+          "roas": 6.306,
+          "delta_pct": -42.2,
+          "bound_pinned": false
+        },
+        {
+          "channel": "meta",
+          "spend": 9138.0,
+          "revenue": 51627.0,
+          "roas": 5.65,
+          "delta_pct": -50.0,
+          "bound_pinned": true
+        },
+        {
+          "channel": "bing",
+          "spend": 4374.0,
+          "revenue": 1545.0,
+          "roas": 0.353,
+          "delta_pct": -50.0,
+          "bound_pinned": true
+        }
+      ]
+    }
+  ]
+}

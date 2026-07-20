@@ -1,0 +1,15 @@
+# ai_layer dependencies (additive to models/requirements.txt, which already
+# provides pandas, numpy, scipy, statsmodels, xgboost used by evidence/explain).
+openai>=1.40          # OpenAI-compatible client for Groq/Ollama/DeepSeek/OpenAI
+pydantic>=2.6         # structured-output contract + validation
+python-dotenv>=1.0    # load ai_layer/.env
+
+# Optional — the orchestrator upgrades to a StateGraph automatically when
+# installed; without it an identical sequential runner is used:
+langgraph>=0.2
+
+# Prototype UI (streamlit bundles altair, used for the charts):
+streamlit>=1.32
+
+# Optional — SHAP hook in explainability.py (gain importance works without it):
+# shap>=0.44

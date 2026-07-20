@@ -1,0 +1,139 @@
+{
+  "horizon": "90d",
+  "channels": [
+    "google",
+    "meta",
+    "bing"
+  ],
+  "optimal_spend": {
+    "google": 167572.0,
+    "meta": 12825.0,
+    "bing": 4374.0
+  },
+  "marginal_roi_at_xstar": {
+    "google": 4.7599,
+    "meta": 4.7631,
+    "bing": 0.3531
+  },
+  "bounds": {
+    "google": {
+      "lb": 78873.5,
+      "ub": 315494.0
+    },
+    "meta": {
+      "lb": 9138.0,
+      "ub": 36552.0
+    },
+    "bing": {
+      "lb": 4374.5,
+      "ub": 17498.0
+    }
+  },
+  "scenarios": [
+    {
+      "delta": 5000,
+      "direction": "increment",
+      "per_channel_adjustment": {
+        "google": 4479,
+        "meta": 521,
+        "bing": 0
+      },
+      "final_spend": {
+        "google": 172050.51,
+        "meta": 13346.49,
+        "bing": 4374.0
+      },
+      "marginal_revenue_impact": 23688
+    },
+    {
+      "delta": 10000,
+      "direction": "increment",
+      "per_channel_adjustment": {
+        "google": 8988,
+        "meta": 1012,
+        "bing": 0
+      },
+      "final_spend": {
+        "google": 176559.57,
+        "meta": 13837.43,
+        "bing": 4374.0
+      },
+      "marginal_revenue_impact": 47150
+    },
+    {
+      "delta": 25000,
+      "direction": "increment",
+      "per_channel_adjustment": {
+        "google": 22515,
+        "meta": 2485,
+        "bing": 0
+      },
+      "final_spend": {
+        "google": 190086.73,
+        "meta": 15310.27,
+        "bing": 4374.0
+      },
+      "marginal_revenue_impact": 116218
+    },
+    {
+      "delta": 50000,
+      "direction": "increment",
+      "per_channel_adjustment": {
+        "google": 45060,
+        "meta": 4940,
+        "bing": 0
+      },
+      "final_spend": {
+        "google": 212632.01,
+        "meta": 17764.99,
+        "bing": 4374.0
+      },
+      "marginal_revenue_impact": 227114
+    },
+    {
+      "delta": -5000,
+      "direction": "decrement",
+      "per_channel_adjustment": {
+        "google": -4540,
+        "meta": -460,
+        "bing": 0
+      },
+      "final_spend": {
+        "google": 163032.4,
+        "meta": 12364.6,
+        "bing": 4374.0
+      },
+      "marginal_revenue_impact": -23916
+    },
+    {
+      "delta": -10000,
+      "direction": "decrement",
+      "per_channel_adjustment": {
+        "google": -9049,
+        "meta": -951,
+        "bing": 0
+      },
+      "final_spend": {
+        "google": 158523.35,
+        "meta": 11873.65,
+        "bing": 4374.0
+      },
+      "marginal_revenue_impact": -48064
+    },
+    {
+      "delta": -25000,
+      "direction": "decrement",
+      "per_channel_adjustment": {
+        "google": -22576,
+        "meta": -2424,
+        "bing": 0
+      },
+      "final_spend": {
+        "google": 144996.18,
+        "meta": 10400.82,
+        "bing": 4374.0
+      },
+      "marginal_revenue_impact": -121932
+    }
+  ]
+}

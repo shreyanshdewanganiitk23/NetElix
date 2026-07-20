@@ -1,0 +1,87 @@
+[19:32:45] ============================================================
+[19:32:45] GOOGLE ADS — BASELINE MODELS
+[19:32:45] Train → 2025-12-31  |  Val → 2026-03-07  |  Test → data end
+[19:32:45] ============================================================
+Loaded Google: 19,272 rows | 2024-01-01 → 2026-06-04
+[19:32:45] 
+─── MODEL 1: ETS (Holt-Winters, channel-level) ───
+[19:32:45] ETS | Train: 731d  Val: 66d  Test: 89d
+[19:32:45] ETS | Fitting Holt-Winters (mul trend, mul seasonal, period=7) …
+/nuvodata/User_data/neeraj/NetElix/NetElix/venv/lib/python3.12/site-packages/statsmodels/tsa/holtwinters/model.py:903: ConvergenceWarning: Optimization failed to converge. Check mle_retvals.
+  warnings.warn(
+[19:32:46] ETS | Fit complete in 0.5s  |  AIC=13253.5
+[19:32:46] ETS | Starting 5-fold rolling-origin CV …
+[19:32:46] ETS | CV fold 1 (2025-07-01)  sMAPE=45.0%  RMSSE=0.194
+[19:32:47] ETS | CV fold 2 (2025-08-01)  sMAPE=37.0%  RMSSE=0.251
+[19:32:47] ETS | CV fold 3 (2025-09-01)  sMAPE=49.7%  RMSSE=0.384
+[19:32:48] ETS | CV fold 4 (2025-10-01)  sMAPE=31.4%  RMSSE=0.304
+[19:32:48] ETS | CV fold 5 (2025-11-01)  sMAPE=105.0%  RMSSE=3.494
+
+  [ETS Google Channel-Daily]
+  ──────────────────────────────────────────────────
+  MAE                   : 10324.5831
+  RMSE                  : 11398.3586
+  sMAPE                 :   189.6743
+  WAPE                  :    97.7198
+  RMSSE                 :     0.7614
+  pinball_P10           :  1056.5502
+  pinball_P50           :  5162.2915
+  pinball_P90           :  1539.2672
+  CRPS_approx           :  2586.0363
+  coverage_80pct        :    66.2921
+  interval_width        : 11995.4704
+  winkler_80            : 25958.1739
+  cv_mean_sMAPE         :    53.6204
+  cv_mean_RMSSE         :     0.9252
+  n=89 observations
+[19:32:49] 
+─── MODEL 2: LightGBM-Quantile (GPU-accelerated if available) ───
+[19:32:49] LGBM | Detecting GPU …
+[19:32:49] ────────────────────────────────────────────────────────────
+[19:32:49]   GPU  Name                               Free    Total   Util
+[19:32:49]   ────────────────────────────────────────────────────────
+[19:32:49]   [0]  NVIDIA H100 80GB HBM3           57878MB  81559MB    0%  [███████░░░] 71% free
+[19:32:49]   [1]  NVIDIA H100 80GB HBM3           81087MB  81559MB    0%  [█████████░] 99% free
+[19:32:49]   [2]  NVIDIA H100 80GB HBM3           81087MB  81559MB    0%  [█████████░] 99% free
+[19:32:49]   [3]  NVIDIA H100 80GB HBM3           26652MB  81559MB    0%  [███░░░░░░░] 33% free
+[19:32:49]   [4]  NVIDIA H100 80GB HBM3           81087MB  81559MB    0%  [█████████░] 99% free
+[19:32:49]   [5]  NVIDIA H100 80GB HBM3           81087MB  81559MB    0%  [█████████░] 99% free
+[19:32:49]   [6]  NVIDIA H100 80GB HBM3           81087MB  81559MB    0%  [█████████░] 99% free
+[19:32:49]   [7]  NVIDIA H100 80GB HBM3           72377MB  81559MB    0%  [████████░░] 89% free
+[19:32:49] ────────────────────────────────────────────────────────────
+[19:32:49] Selected GPU 1: NVIDIA H100 80GB HBM3 (81087MB free of 81559MB)
+[19:32:49] LGBM | Building features …
+  [19:32:49] Sorted 19,272 rows × 11 cols
+  [19:32:49] Calendar features done
+  [19:32:49] Fourier features done
+  [19:32:49] Spend / adstock features done
+  [19:32:50] Lag features done  (lags: 1, 7, 14, 28, 365)
+  [19:32:50] Rolling mean/std done  (windows: 7, 28, 90)
+  [19:32:50] EWMA features done  (spans: 7, 28)
+  [19:32:50] Feature store complete — 19,272 rows × 49 cols  (0.2s total)
+[19:32:50] LGBM | Features: 36  Train: 15,527  Val: 1,383  Test: 1,803
+[19:32:50] LGBM | Training P10 (quantile=0.1) …
+[LightGBM] [Fatal] CUDA Tree Learner was not enabled in this build.
+Please recompile with CMake option -DUSE_CUDA=1
+Traceback (most recent call last):
+  File "/nuvodata/User_data/neeraj/NetElix/NetElix/models/google/baseline.py", line 521, in <module>
+    main()
+  File "/nuvodata/User_data/neeraj/NetElix/NetElix/models/google/baseline.py", line 486, in main
+    lgbm_metrics = run_lgbm(df)
+                   ^^^^^^^^^^^^
+  File "/nuvodata/User_data/neeraj/NetElix/NetElix/models/google/baseline.py", line 267, in run_lgbm
+    m.fit(
+  File "/nuvodata/User_data/neeraj/NetElix/NetElix/venv/lib/python3.12/site-packages/lightgbm/sklearn.py", line 1398, in fit
+    super().fit(
+  File "/nuvodata/User_data/neeraj/NetElix/NetElix/venv/lib/python3.12/site-packages/lightgbm/sklearn.py", line 1049, in fit
+    self._Booster = train(
+                    ^^^^^^
+  File "/nuvodata/User_data/neeraj/NetElix/NetElix/venv/lib/python3.12/site-packages/lightgbm/engine.py", line 297, in train
+    booster = Booster(params=params, train_set=train_set)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nuvodata/User_data/neeraj/NetElix/NetElix/venv/lib/python3.12/site-packages/lightgbm/basic.py", line 3660, in __init__
+    _safe_call(
+  File "/nuvodata/User_data/neeraj/NetElix/NetElix/venv/lib/python3.12/site-packages/lightgbm/basic.py", line 313, in _safe_call
+    raise LightGBMError(_LIB.LGBM_GetLastError().decode("utf-8"))
+lightgbm.basic.LightGBMError: CUDA Tree Learner was not enabled in this build.
+Please recompile with CMake option -DUSE_CUDA=1

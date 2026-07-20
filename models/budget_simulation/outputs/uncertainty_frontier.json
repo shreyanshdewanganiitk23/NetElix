@@ -1,0 +1,238 @@
+{
+  "horizon": "90d",
+  "method": "parametric_K_uncertainty_frontier",
+  "z": 1.28,
+  "ci_level": "80%",
+  "lb_mult": 0.5,
+  "ub_mult": 2.0,
+  "budget_multiples_swept": [
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    1.0,
+    1.1,
+    1.2,
+    1.3,
+    1.5,
+    1.75,
+    2.0
+  ],
+  "current_total_spend": 184772.0,
+  "current_total_revenue": 1021078.0,
+  "current_blended_roas": 5.5261,
+  "note": "P10/P90 evaluated at the P50-optimal allocation \u2014 uncertainty in revenue given we optimised under the median saturation assumption.",
+  "unambiguous_budget_steps": [
+    {
+      "budget_mult": 0.6,
+      "prev_budget_mult": 0.5,
+      "rev_p10_here": 584796.0,
+      "rev_p50_prev": 557718.0,
+      "margin": 27078.0
+    },
+    {
+      "budget_mult": 0.7,
+      "prev_budget_mult": 0.6,
+      "rev_p10_here": 675094.0,
+      "rev_p50_prev": 662680.0,
+      "margin": 12414.0
+    },
+    {
+      "budget_mult": 1.5,
+      "prev_budget_mult": 1.3,
+      "rev_p10_here": 1298457.0,
+      "rev_p50_prev": 1292685.0,
+      "margin": 5772.0
+    },
+    {
+      "budget_mult": 1.75,
+      "prev_budget_mult": 1.5,
+      "rev_p10_here": 1464334.0,
+      "rev_p50_prev": 1446107.0,
+      "margin": 18227.0
+    }
+  ],
+  "frontier": [
+    {
+      "budget_mult": 0.5,
+      "total_spend": 92386.0,
+      "infeasible": false,
+      "rev_p50": 557718.0,
+      "rev_p10": 491046.0,
+      "rev_p90": 645415.0,
+      "rel_band": 0.277,
+      "per_channel_spend": {
+        "google": 78874.0,
+        "meta": 9138.0,
+        "bing": 4374.0
+      },
+      "optimizer_message": "Optimization terminated successfully"
+    },
+    {
+      "budget_mult": 0.6,
+      "total_spend": 110863.0,
+      "infeasible": false,
+      "rev_p50": 662680.0,
+      "rev_p10": 584796.0,
+      "rev_p90": 764570.0,
+      "rel_band": 0.271,
+      "per_channel_spend": {
+        "google": 97351.0,
+        "meta": 9138.0,
+        "bing": 4375.0
+      },
+      "optimizer_message": "Optimization terminated successfully"
+    },
+    {
+      "budget_mult": 0.7,
+      "total_spend": 129340.0,
+      "infeasible": false,
+      "rev_p50": 763273.0,
+      "rev_p10": 675094.0,
+      "rev_p90": 878022.0,
+      "rel_band": 0.266,
+      "per_channel_spend": {
+        "google": 115828.0,
+        "meta": 9138.0,
+        "bing": 4374.0
+      },
+      "optimizer_message": "Optimization terminated successfully"
+    },
+    {
+      "budget_mult": 0.8,
+      "total_spend": 147818.0,
+      "infeasible": false,
+      "rev_p50": 859765.0,
+      "rev_p10": 762115.0,
+      "rev_p90": 986192.0,
+      "rel_band": 0.261,
+      "per_channel_spend": {
+        "google": 134101.0,
+        "meta": 9342.0,
+        "bing": 4374.0
+      },
+      "optimizer_message": "Optimization terminated successfully"
+    },
+    {
+      "budget_mult": 0.9,
+      "total_spend": 166295.0,
+      "infeasible": false,
+      "rev_p50": 952602.0,
+      "rev_p10": 846106.0,
+      "rev_p90": 1089840.0,
+      "rel_band": 0.256,
+      "per_channel_spend": {
+        "google": 150823.0,
+        "meta": 11098.0,
+        "bing": 4374.0
+      },
+      "optimizer_message": "Optimization terminated successfully"
+    },
+    {
+      "budget_mult": 1.0,
+      "total_spend": 184772.0,
+      "infeasible": false,
+      "rev_p50": 1042146.0,
+      "rev_p10": 927441.0,
+      "rev_p90": 1189300.0,
+      "rel_band": 0.251,
+      "per_channel_spend": {
+        "google": 167446.0,
+        "meta": 12951.0,
+        "bing": 4374.0
+      },
+      "optimizer_message": "Optimization terminated successfully"
+    },
+    {
+      "budget_mult": 1.1,
+      "total_spend": 203249.0,
+      "infeasible": false,
+      "rev_p50": 1128569.0,
+      "rev_p10": 1006264.0,
+      "rev_p90": 1284790.0,
+      "rel_band": 0.247,
+      "per_channel_spend": {
+        "google": 184318.0,
+        "meta": 14557.0,
+        "bing": 4374.0
+      },
+      "optimizer_message": "Optimization terminated successfully"
+    },
+    {
+      "budget_mult": 1.2,
+      "total_spend": 221726.0,
+      "infeasible": false,
+      "rev_p50": 1212032.0,
+      "rev_p10": 1082653.0,
+      "rev_p90": 1376600.0,
+      "rel_band": 0.243,
+      "per_channel_spend": {
+        "google": 200783.0,
+        "meta": 16569.0,
+        "bing": 4374.0
+      },
+      "optimizer_message": "Optimization terminated successfully"
+    },
+    {
+      "budget_mult": 1.3,
+      "total_spend": 240204.0,
+      "infeasible": false,
+      "rev_p50": 1292685.0,
+      "rev_p10": 1156757.0,
+      "rev_p90": 1464881.0,
+      "rel_band": 0.238,
+      "per_channel_spend": {
+        "google": 217529.0,
+        "meta": 18300.0,
+        "bing": 4374.0
+      },
+      "optimizer_message": "Optimization terminated successfully"
+    },
+    {
+      "budget_mult": 1.5,
+      "total_spend": 277158.0,
+      "infeasible": false,
+      "rev_p50": 1446107.0,
+      "rev_p10": 1298457.0,
+      "rev_p90": 1631708.0,
+      "rel_band": 0.23,
+      "per_channel_spend": {
+        "google": 250960.0,
+        "meta": 21824.0,
+        "bing": 4375.0
+      },
+      "optimizer_message": "Optimization terminated successfully"
+    },
+    {
+      "budget_mult": 1.75,
+      "total_spend": 323351.0,
+      "infeasible": false,
+      "rev_p50": 1624376.0,
+      "rev_p10": 1464334.0,
+      "rev_p90": 1823756.0,
+      "rel_band": 0.221,
+      "per_channel_spend": {
+        "google": 292637.0,
+        "meta": 26340.0,
+        "bing": 4374.0
+      },
+      "optimizer_message": "Optimization terminated successfully"
+    },
+    {
+      "budget_mult": 2.0,
+      "total_spend": 369544.0,
+      "infeasible": false,
+      "rev_p50": 1746843.0,
+      "rev_p10": 1579207.0,
+      "rev_p90": 1954472.0,
+      "rel_band": 0.215,
+      "per_channel_spend": {
+        "google": 315494.0,
+        "meta": 36552.0,
+        "bing": 17498.0
+      },
+      "optimizer_message": "Optimization terminated successfully"
+    }
+  ]
+}

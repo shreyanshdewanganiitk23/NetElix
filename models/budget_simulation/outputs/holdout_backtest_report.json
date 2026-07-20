@@ -1,0 +1,59 @@
+{
+  "description": "True holdout backtest. Val period (2026-01-01 to 2026-03-07) was NOT used during response-model training. Hill curve SHAPE (K) is from the test-period fit; Vmax is re-anchored to val-period actual revenue to remove level shift. Measures genuine out-of-sample allocation inefficiency.",
+  "val_window": {
+    "start": "2026-01-01",
+    "end": "2026-03-07"
+  },
+  "total_budget": 103321.78,
+  "total_actual_canonical_revenue": 651140.51,
+  "total_model_rev_at_actual_split": 651140.51,
+  "total_model_rev_at_optimal_split": 701882.9,
+  "missed_revenue_gap": 50742.39,
+  "missed_revenue_gap_pct": 7.7928,
+  "optimiser_success": true,
+  "optimiser_message": "Optimization terminated successfully",
+  "test_period_gap_pct_for_comparison": 2.0678,
+  "gap_difference_pp": 5.725,
+  "allocation_recommendation_stable": false,
+  "channels": [
+    {
+      "channel": "google",
+      "actual_spend": 87136.25,
+      "opt_spend": 77199.8,
+      "delta_spend": -9936.46,
+      "delta_spend_pct": -11.4,
+      "actual_canonical_revenue": 517632.43,
+      "model_rev_at_actual_spend": 517632.43,
+      "model_rev_at_opt_spend": 463970.69,
+      "curve_error_vs_canonical": 0.0,
+      "curve_error_pct": 0.0,
+      "anchor_scale": 0.937669
+    },
+    {
+      "channel": "meta",
+      "actual_spend": 12019.48,
+      "opt_spend": 24038.96,
+      "delta_spend": 12019.48,
+      "delta_spend_pct": 100.0,
+      "actual_canonical_revenue": 132868.24,
+      "model_rev_at_actual_spend": 132868.24,
+      "model_rev_at_opt_spend": 237592.29,
+      "curve_error_vs_canonical": -0.0,
+      "curve_error_pct": -0.0,
+      "anchor_scale": 2.013828
+    },
+    {
+      "channel": "bing",
+      "actual_spend": 4166.05,
+      "opt_spend": 2083.03,
+      "delta_spend": -2083.03,
+      "delta_spend_pct": -50.0,
+      "actual_canonical_revenue": 639.84,
+      "model_rev_at_actual_spend": 639.84,
+      "model_rev_at_opt_spend": 319.92,
+      "curve_error_vs_canonical": 0.0,
+      "curve_error_pct": 0.0,
+      "anchor_scale": 0.434968
+    }
+  ]
+}

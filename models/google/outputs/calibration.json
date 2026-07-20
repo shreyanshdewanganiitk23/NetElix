@@ -1,0 +1,12 @@
+{
+  "q_hat": -1515.6799126778906,
+  "pre_cqr_val_coverage": 0.9393939393939394,
+  "post_cqr_test_coverage": 0.8876404494382022,
+  "target_coverage": 0.8,
+  "method": "EnCQR",
+  "encqr_scale_s": 0.66,
+  "encqr_val_cov": 0.7878787878787878,
+  "encqr_test_cov": 0.8651685393258427,
+  "cqr_test_cov": 0.9662921348314607,
+  "n_boot": 5
+}

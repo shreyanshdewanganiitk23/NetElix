@@ -1,0 +1,12 @@
+# Pin the base theme — ai_layer/app_streamlit.py's custom CSS is a glossy-dark
+# design (glass panels on deep navy); pinning base=dark keeps native widgets
+# (tables, expanders, chart axes) consistent with it on every machine.
+[theme]
+base = "dark"
+primaryColor = "#3987e5"
+backgroundColor = "#0a0f1e"
+secondaryBackgroundColor = "#101a2e"
+textColor = "#e8eef8"
+
+[browser]
+gatherUsageStats = false

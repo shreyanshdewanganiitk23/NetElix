@@ -1,0 +1,13 @@
+{
+  "best_val_pinball": 83.11336898803711,
+  "params": {
+    "eta": 0.054531728685001384,
+    "max_depth": 3,
+    "min_child_weight": 40,
+    "subsample": 0.7424854810677135,
+    "colsample_bytree": 0.5694198509714914,
+    "alpha": 0.008132034112107262,
+    "lambda": 0.008571972783186072
+  },
+  "n_trials": 60
+}

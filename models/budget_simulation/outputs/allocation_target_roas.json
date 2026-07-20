@@ -1,0 +1,58 @@
+{
+  "scenario": "target_roas",
+  "horizon": "90d",
+  "success": true,
+  "message": "Optimization terminated successfully",
+  "tau": 5.0,
+  "budget": null,
+  "current_total_spend": 184772.0,
+  "opt_total_spend": 329169.0,
+  "current_total_rev": 1021078.0,
+  "opt_total_rev": 1645845.0,
+  "revenue_lift": 624767.0,
+  "revenue_lift_pct": 61.19,
+  "current_roas": 5.526,
+  "opt_roas": 5.0,
+  "channels": [
+    {
+      "channel": "google",
+      "method": "fitted",
+      "current_spend": 157747.0,
+      "opt_spend": 297887.0,
+      "delta_spend": 140140.0,
+      "delta_pct": 88.8,
+      "current_rev": 923494.0,
+      "opt_rev": 1515497.0,
+      "opt_roas": 5.087,
+      "marginal_roi": 3.6711,
+      "bound_pinned": ""
+    },
+    {
+      "channel": "meta",
+      "method": "pooled",
+      "current_spend": 18276.0,
+      "opt_spend": 26907.0,
+      "delta_spend": 8631.0,
+      "delta_pct": 47.2,
+      "current_rev": 94495.0,
+      "opt_rev": 128803.0,
+      "opt_roas": 4.787,
+      "marginal_roi": 3.6799,
+      "bound_pinned": ""
+    },
+    {
+      "channel": "bing",
+      "method": "linear_capped",
+      "current_spend": 8749.0,
+      "opt_spend": 4374.0,
+      "delta_spend": -4374.0,
+      "delta_pct": -50.0,
+      "current_rev": 3089.0,
+      "opt_rev": 1545.0,
+      "opt_roas": 0.353,
+      "marginal_roi": 0.3531,
+      "bound_pinned": "lower"
+    }
+  ],
+  "marginal_spread": 3.3268
+}

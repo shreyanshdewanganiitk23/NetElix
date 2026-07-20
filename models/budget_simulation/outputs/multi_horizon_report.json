@@ -1,0 +1,317 @@
+{
+  "horizons_run": [
+    "30d",
+    "60d",
+    "90d"
+  ],
+  "scenario": "max_response",
+  "robustness": {
+    "bing": {
+      "directions": {
+        "30d": "-",
+        "60d": "-",
+        "90d": "-"
+      },
+      "robust": true
+    },
+    "google": {
+      "directions": {
+        "30d": "+",
+        "60d": "+",
+        "90d": "+"
+      },
+      "robust": true
+    },
+    "meta": {
+      "directions": {
+        "30d": "-",
+        "60d": "-",
+        "90d": "-"
+      },
+      "robust": true
+    }
+  },
+  "summary": {
+    "30d": {
+      "success": true,
+      "revenue_lift_pct": 1.9,
+      "opt_roas": 5.251,
+      "current_roas": 5.153,
+      "marginal_spread_interior": 0.0,
+      "n_interior": 1,
+      "channels": [
+        {
+          "channel": "google",
+          "delta_pct": 8.1,
+          "delta_spend": 3373.0,
+          "opt_roas": 5.387,
+          "marginal_roi": 3.9086,
+          "bound_pinned": ""
+        },
+        {
+          "channel": "meta",
+          "delta_pct": -50.0,
+          "delta_spend": -2952.0,
+          "opt_roas": 3.741,
+          "marginal_roi": 3.1843,
+          "bound_pinned": "lower"
+        },
+        {
+          "channel": "bing",
+          "delta_pct": -50.0,
+          "delta_spend": -422.0,
+          "opt_roas": 1.254,
+          "marginal_roi": 1.254,
+          "bound_pinned": "lower"
+        }
+      ]
+    },
+    "60d": {
+      "success": true,
+      "revenue_lift_pct": 2.11,
+      "opt_roas": 5.814,
+      "current_roas": 5.694,
+      "marginal_spread_interior": 0.0017,
+      "n_interior": 2,
+      "channels": [
+        {
+          "channel": "google",
+          "delta_pct": 6.6,
+          "delta_spend": 6720.0,
+          "opt_roas": 5.888,
+          "marginal_roi": 4.3157,
+          "bound_pinned": ""
+        },
+        {
+          "channel": "meta",
+          "delta_pct": -41.3,
+          "delta_spend": -4197.0,
+          "opt_roas": 6.769,
+          "marginal_roi": 4.3174,
+          "bound_pinned": ""
+        },
+        {
+          "channel": "bing",
+          "delta_pct": -50.0,
+          "delta_spend": -2523.0,
+          "opt_roas": 0.411,
+          "marginal_roi": 0.4112,
+          "bound_pinned": "lower"
+        }
+      ]
+    },
+    "90d": {
+      "success": true,
+      "revenue_lift_pct": 2.06,
+      "opt_roas": 5.64,
+      "current_roas": 5.526,
+      "marginal_spread_interior": 0.0006,
+      "n_interior": 2,
+      "channels": [
+        {
+          "channel": "google",
+          "delta_pct": 6.2,
+          "delta_spend": 9801.0,
+          "opt_roas": 5.793,
+          "marginal_roi": 4.7602,
+          "bound_pinned": ""
+        },
+        {
+          "channel": "meta",
+          "delta_pct": -29.7,
+          "delta_spend": -5426.0,
+          "opt_roas": 5.445,
+          "marginal_roi": 4.7608,
+          "bound_pinned": ""
+        },
+        {
+          "channel": "bing",
+          "delta_pct": -50.0,
+          "delta_spend": -4374.0,
+          "opt_roas": 0.353,
+          "marginal_roi": 0.3531,
+          "bound_pinned": "lower"
+        }
+      ]
+    }
+  },
+  "full_reports": {
+    "30d": {
+      "scenario": "max_response",
+      "horizon": "30d",
+      "success": true,
+      "message": "Optimization terminated successfully",
+      "tau": null,
+      "budget": 48445.0,
+      "current_total_spend": 48445.0,
+      "opt_total_spend": 48445.0,
+      "current_total_rev": 249620.0,
+      "opt_total_rev": 254371.0,
+      "revenue_lift": 4751.0,
+      "revenue_lift_pct": 1.9,
+      "current_roas": 5.153,
+      "opt_roas": 5.251,
+      "channels": [
+        {
+          "channel": "google",
+          "method": "fitted",
+          "current_spend": 41699.0,
+          "opt_spend": 45072.0,
+          "delta_spend": 3373.0,
+          "delta_pct": 8.1,
+          "current_rev": 229339.0,
+          "opt_rev": 242800.0,
+          "opt_roas": 5.387,
+          "marginal_roi": 3.9086,
+          "bound_pinned": ""
+        },
+        {
+          "channel": "meta",
+          "method": "pooled",
+          "current_spend": 5903.0,
+          "opt_spend": 2952.0,
+          "delta_spend": -2952.0,
+          "delta_pct": -50.0,
+          "current_rev": 19223.0,
+          "opt_rev": 11043.0,
+          "opt_roas": 3.741,
+          "marginal_roi": 3.1843,
+          "bound_pinned": "lower"
+        },
+        {
+          "channel": "bing",
+          "method": "linear_capped",
+          "current_spend": 843.0,
+          "opt_spend": 422.0,
+          "delta_spend": -422.0,
+          "delta_pct": -50.0,
+          "current_rev": 1057.0,
+          "opt_rev": 529.0,
+          "opt_roas": 1.254,
+          "marginal_roi": 1.254,
+          "bound_pinned": "lower"
+        }
+      ],
+      "marginal_spread_interior": 0.0,
+      "n_interior": 1
+    },
+    "60d": {
+      "scenario": "max_response",
+      "horizon": "60d",
+      "success": true,
+      "message": "Optimization terminated successfully",
+      "tau": null,
+      "budget": 116625.0,
+      "current_total_spend": 116625.0,
+      "opt_total_spend": 116625.0,
+      "current_total_rev": 664080.0,
+      "opt_total_rev": 678098.0,
+      "revenue_lift": 14018.0,
+      "revenue_lift_pct": 2.11,
+      "current_roas": 5.694,
+      "opt_roas": 5.814,
+      "channels": [
+        {
+          "channel": "google",
+          "method": "fitted",
+          "current_spend": 101426.0,
+          "opt_spend": 108146.0,
+          "delta_spend": 6720.0,
+          "delta_pct": 6.6,
+          "current_rev": 607251.0,
+          "opt_rev": 636742.0,
+          "opt_roas": 5.888,
+          "marginal_roi": 4.3157,
+          "bound_pinned": ""
+        },
+        {
+          "channel": "meta",
+          "method": "fitted",
+          "current_spend": 10153.0,
+          "opt_spend": 5956.0,
+          "delta_spend": -4197.0,
+          "delta_pct": -41.3,
+          "current_rev": 54754.0,
+          "opt_rev": 40319.0,
+          "opt_roas": 6.769,
+          "marginal_roi": 4.3174,
+          "bound_pinned": ""
+        },
+        {
+          "channel": "bing",
+          "method": "linear_capped",
+          "current_spend": 5046.0,
+          "opt_spend": 2523.0,
+          "delta_spend": -2523.0,
+          "delta_pct": -50.0,
+          "current_rev": 2075.0,
+          "opt_rev": 1037.0,
+          "opt_roas": 0.411,
+          "marginal_roi": 0.4112,
+          "bound_pinned": "lower"
+        }
+      ],
+      "marginal_spread_interior": 0.0017,
+      "n_interior": 2
+    },
+    "90d": {
+      "scenario": "max_response",
+      "horizon": "90d",
+      "success": true,
+      "message": "Optimization terminated successfully",
+      "tau": null,
+      "budget": 184772.0,
+      "current_total_spend": 184772.0,
+      "opt_total_spend": 184772.0,
+      "current_total_rev": 1021078.0,
+      "opt_total_rev": 1042146.0,
+      "revenue_lift": 21069.0,
+      "revenue_lift_pct": 2.06,
+      "current_roas": 5.526,
+      "opt_roas": 5.64,
+      "channels": [
+        {
+          "channel": "google",
+          "method": "fitted",
+          "current_spend": 157747.0,
+          "opt_spend": 167548.0,
+          "delta_spend": 9801.0,
+          "delta_pct": 6.2,
+          "current_rev": 923494.0,
+          "opt_rev": 970639.0,
+          "opt_roas": 5.793,
+          "marginal_roi": 4.7602,
+          "bound_pinned": ""
+        },
+        {
+          "channel": "meta",
+          "method": "pooled",
+          "current_spend": 18276.0,
+          "opt_spend": 12850.0,
+          "delta_spend": -5426.0,
+          "delta_pct": -29.7,
+          "current_rev": 94495.0,
+          "opt_rev": 69963.0,
+          "opt_roas": 5.445,
+          "marginal_roi": 4.7608,
+          "bound_pinned": ""
+        },
+        {
+          "channel": "bing",
+          "method": "linear_capped",
+          "current_spend": 8749.0,
+          "opt_spend": 4374.0,
+          "delta_spend": -4374.0,
+          "delta_pct": -50.0,
+          "current_rev": 3089.0,
+          "opt_rev": 1545.0,
+          "opt_roas": 0.353,
+          "marginal_roi": 0.3531,
+          "bound_pinned": "lower"
+        }
+      ],
+      "marginal_spread_interior": 0.0006,
+      "n_interior": 2
+    }
+  }
+}

@@ -1,0 +1,7 @@
+scenario,scenario_key,total_spend,total_revenue,blended_roas,revenue_lift_pct,spend_delta_pct,lift_per_extra_rupee,converged,google_spend,google_roas,google_delta_pct,google_pinned,meta_spend,meta_roas,meta_delta_pct,meta_pinned,bing_spend,bing_roas,bing_delta_pct,bing_pinned
+Baseline,baseline,184884.0,1021556.0,5.525,0.0,0.0,,True,157747.0,5.854,0.0,False,18387.0,5.165,0.0,False,8750.0,0.353,0.0,False
+max_response 1.0x,max_response_1.0x,184772.0,1042146.0,5.64,2.02,-0.1,,False,167544.0,5.793,6.2,False,12853.0,5.445,-29.7,False,4374.0,0.353,-50.0,True
+max_response 1.2x,max_response_1.2x,221726.0,1212032.0,5.466,18.65,19.9,5.17,True,200791.0,5.595,27.3,False,16561.0,5.254,-9.4,False,4374.0,0.353,-50.0,True
+max_response 0.8x,max_response_0.8x,147818.0,859765.0,5.816,-15.84,-20.0,,True,134305.0,6.006,-14.9,False,9138.0,5.65,-50.0,True,4374.0,0.353,-50.0,True
+target_roas τ=5.0,target_roas_tau5.0,329169.0,1645847.0,5.0,61.11,78.0,4.3268,True,297759.0,5.088,88.8,False,27036.0,4.782,47.9,False,4374.0,0.353,-50.0,True
+target_roas τ=6.0,target_roas_tau6.0,104612.0,627671.0,6.0,-38.56,-43.4,,True,91099.0,6.306,-42.2,False,9138.0,5.65,-50.0,True,4374.0,0.353,-50.0,True

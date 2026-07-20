@@ -1,0 +1,27 @@
+{
+  "w_ets": 0.12,
+  "w_xgb": 0.88,
+  "val_wape": 68.4319739214729,
+  "sparse_types_routed_tsb": [
+    "Generic_Brand"
+  ],
+  "sparse_zero_rate_threshold": 0.55,
+  "encqr_scale_s": 1.0,
+  "ensemble_test_coverage": 71.11111111111111,
+  "compare": {
+    "xgb_only": {
+      "sMAPE": 61.22591146497432,
+      "WAPE": 52.09512181211227,
+      "RMSSE": 0.2100423911915065,
+      "CRPS_approx": 334.9785507098147,
+      "coverage_80pct": 85.55555555555556
+    },
+    "ensemble": {
+      "sMAPE": 55.147778403642675,
+      "WAPE": 49.95330251987958,
+      "RMSSE": 0.20039395423226458,
+      "CRPS_approx": 340.9017840896585,
+      "coverage_80pct": 71.11111111111111
+    }
+  }
+}

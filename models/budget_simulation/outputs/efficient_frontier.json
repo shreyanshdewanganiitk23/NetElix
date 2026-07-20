@@ -1,0 +1,223 @@
+{
+  "horizon": "90d",
+  "current_total_spend": 184772.0,
+  "current_total_revenue": 1021078.0,
+  "current_blended_roas": 5.5261,
+  "lb_mult": 0.5,
+  "ub_mult": 2.0,
+  "budget_multiples_swept": [
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    1.0,
+    1.1,
+    1.2,
+    1.3,
+    1.5,
+    1.75,
+    2.0
+  ],
+  "knee_point": {
+    "budget_mult": 0.7,
+    "total_spend": 129340.0,
+    "total_revenue": 763273.0,
+    "blended_roas": 5.9013,
+    "marginal_rev_per_rupee": 5.4442
+  },
+  "frontier": [
+    {
+      "budget_mult": 0.5,
+      "total_spend": 92386.0,
+      "infeasible": false,
+      "total_revenue": 557718.0,
+      "blended_roas": 6.0368,
+      "revenue_lift_vs_current": -463360.0,
+      "revenue_lift_pct": -45.38,
+      "per_channel_spend": {
+        "google": 78874.0,
+        "meta": 9138.0,
+        "bing": 4374.0
+      },
+      "optimizer_message": "Optimization terminated successfully",
+      "marginal_rev_per_rupee": null
+    },
+    {
+      "budget_mult": 0.6,
+      "total_spend": 110863.0,
+      "infeasible": false,
+      "total_revenue": 662680.0,
+      "blended_roas": 5.9775,
+      "revenue_lift_vs_current": -358398.0,
+      "revenue_lift_pct": -35.1,
+      "per_channel_spend": {
+        "google": 97351.0,
+        "meta": 9138.0,
+        "bing": 4374.0
+      },
+      "optimizer_message": "Optimization terminated successfully",
+      "marginal_rev_per_rupee": 5.6807
+    },
+    {
+      "budget_mult": 0.7,
+      "total_spend": 129340.0,
+      "infeasible": false,
+      "total_revenue": 763273.0,
+      "blended_roas": 5.9013,
+      "revenue_lift_vs_current": -257805.0,
+      "revenue_lift_pct": -25.25,
+      "per_channel_spend": {
+        "google": 115828.0,
+        "meta": 9138.0,
+        "bing": 4374.0
+      },
+      "optimizer_message": "Optimization terminated successfully",
+      "marginal_rev_per_rupee": 5.4442
+    },
+    {
+      "budget_mult": 0.8,
+      "total_spend": 147818.0,
+      "infeasible": false,
+      "total_revenue": 859766.0,
+      "blended_roas": 5.8164,
+      "revenue_lift_vs_current": -161312.0,
+      "revenue_lift_pct": -15.8,
+      "per_channel_spend": {
+        "google": 134217.0,
+        "meta": 9227.0,
+        "bing": 4374.0
+      },
+      "optimizer_message": "Optimization terminated successfully",
+      "marginal_rev_per_rupee": 5.222
+    },
+    {
+      "budget_mult": 0.9,
+      "total_spend": 166295.0,
+      "infeasible": false,
+      "total_revenue": 952602.0,
+      "blended_roas": 5.7284,
+      "revenue_lift_vs_current": -68475.0,
+      "revenue_lift_pct": -6.71,
+      "per_channel_spend": {
+        "google": 150861.0,
+        "meta": 11060.0,
+        "bing": 4374.0
+      },
+      "optimizer_message": "Optimization terminated successfully",
+      "marginal_rev_per_rupee": 5.0244
+    },
+    {
+      "budget_mult": 1.0,
+      "total_spend": 184772.0,
+      "infeasible": false,
+      "total_revenue": 1042146.0,
+      "blended_roas": 5.6402,
+      "revenue_lift_vs_current": 21068.0,
+      "revenue_lift_pct": 2.06,
+      "per_channel_spend": {
+        "google": 167480.0,
+        "meta": 12917.0,
+        "bing": 4374.0
+      },
+      "optimizer_message": "Optimization terminated successfully",
+      "marginal_rev_per_rupee": 4.8462
+    },
+    {
+      "budget_mult": 1.1,
+      "total_spend": 203249.0,
+      "infeasible": false,
+      "total_revenue": 1128570.0,
+      "blended_roas": 5.5526,
+      "revenue_lift_vs_current": 107492.0,
+      "revenue_lift_pct": 10.53,
+      "per_channel_spend": {
+        "google": 184227.0,
+        "meta": 14647.0,
+        "bing": 4374.0
+      },
+      "optimizer_message": "Optimization terminated successfully",
+      "marginal_rev_per_rupee": 4.6774
+    },
+    {
+      "budget_mult": 1.2,
+      "total_spend": 221726.0,
+      "infeasible": false,
+      "total_revenue": 1212030.0,
+      "blended_roas": 5.4663,
+      "revenue_lift_vs_current": 190953.0,
+      "revenue_lift_pct": 18.7,
+      "per_channel_spend": {
+        "google": 201098.0,
+        "meta": 16254.0,
+        "bing": 4375.0
+      },
+      "optimizer_message": "Optimization terminated successfully",
+      "marginal_rev_per_rupee": 4.517
+    },
+    {
+      "budget_mult": 1.3,
+      "total_spend": 240204.0,
+      "infeasible": false,
+      "total_revenue": 1292684.0,
+      "blended_roas": 5.3816,
+      "revenue_lift_vs_current": 271607.0,
+      "revenue_lift_pct": 26.6,
+      "per_channel_spend": {
+        "google": 217406.0,
+        "meta": 18423.0,
+        "bing": 4374.0
+      },
+      "optimizer_message": "Optimization terminated successfully",
+      "marginal_rev_per_rupee": 4.3649
+    },
+    {
+      "budget_mult": 1.5,
+      "total_spend": 277158.0,
+      "infeasible": false,
+      "total_revenue": 1446107.0,
+      "blended_roas": 5.2176,
+      "revenue_lift_vs_current": 425029.0,
+      "revenue_lift_pct": 41.63,
+      "per_channel_spend": {
+        "google": 250895.0,
+        "meta": 21888.0,
+        "bing": 4374.0
+      },
+      "optimizer_message": "Optimization terminated successfully",
+      "marginal_rev_per_rupee": 4.1517
+    },
+    {
+      "budget_mult": 1.75,
+      "total_spend": 323351.0,
+      "infeasible": false,
+      "total_revenue": 1624376.0,
+      "blended_roas": 5.0236,
+      "revenue_lift_vs_current": 603298.0,
+      "revenue_lift_pct": 59.08,
+      "per_channel_spend": {
+        "google": 292682.0,
+        "meta": 26295.0,
+        "bing": 4374.0
+      },
+      "optimizer_message": "Optimization terminated successfully",
+      "marginal_rev_per_rupee": 3.8592
+    },
+    {
+      "budget_mult": 2.0,
+      "total_spend": 369544.0,
+      "infeasible": false,
+      "total_revenue": 1746843.0,
+      "blended_roas": 4.727,
+      "revenue_lift_vs_current": 725765.0,
+      "revenue_lift_pct": 71.08,
+      "per_channel_spend": {
+        "google": 315494.0,
+        "meta": 36552.0,
+        "bing": 17498.0
+      },
+      "optimizer_message": "Optimization terminated successfully",
+      "marginal_rev_per_rupee": 2.6512
+    }
+  ]
+}

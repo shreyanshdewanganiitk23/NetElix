@@ -1,0 +1,470 @@
+{
+  "google": {
+    "30d": {
+      "PERFORMANCE_MAX": {
+        "actual_revenue": 174604.79,
+        "p10_revenue": 55329.05,
+        "p50_revenue": 130654.58,
+        "p90_revenue": 270967.96,
+        "actual_spend": 29511.7,
+        "roas_actual": 5.9165,
+        "roas_p10": 1.8748,
+        "roas_p50": 4.4272,
+        "roas_p90": 9.1817,
+        "wape_pct": 25.17
+      },
+      "SEARCH": {
+        "actual_revenue": 79513.69,
+        "p10_revenue": 19275.44,
+        "p50_revenue": 48876.73,
+        "p90_revenue": 127109.83,
+        "actual_spend": 10560.13,
+        "roas_actual": 7.5296,
+        "roas_p10": 1.8253,
+        "roas_p50": 4.6284,
+        "roas_p90": 12.0368,
+        "wape_pct": 38.53
+      },
+      "SHOPPING": {
+        "actual_revenue": 53853.66,
+        "p10_revenue": 9330.95,
+        "p50_revenue": 23459.24,
+        "p90_revenue": 46919.86,
+        "actual_spend": 1626.81,
+        "roas_actual": 33.1038,
+        "roas_p10": 5.7357,
+        "roas_p50": 14.4204,
+        "roas_p90": 28.8416,
+        "wape_pct": 56.44
+      },
+      "_total": {
+        "actual_revenue": 307972.14,
+        "p10_revenue": 83935.44,
+        "p50_revenue": 202990.55,
+        "p90_revenue": 444997.65,
+        "actual_spend": 41698.64,
+        "roas_actual": 7.3857,
+        "roas_p10": 2.0129,
+        "roas_p50": 4.868,
+        "roas_p90": 10.6718,
+        "wape_pct": 34.09
+      }
+    },
+    "60d": {
+      "PERFORMANCE_MAX": {
+        "actual_revenue": 304044.19,
+        "p10_revenue": 101644.92,
+        "p50_revenue": 236732.06,
+        "p90_revenue": 512946.39,
+        "actual_spend": 59106.93,
+        "roas_actual": 5.144,
+        "roas_p10": 1.7197,
+        "roas_p50": 4.0051,
+        "roas_p90": 8.6783,
+        "wape_pct": 22.14
+      },
+      "SEARCH": {
+        "actual_revenue": 175793.43,
+        "p10_revenue": 49357.5,
+        "p50_revenue": 116796.09,
+        "p90_revenue": 285403.17,
+        "actual_spend": 24595.14,
+        "roas_actual": 7.1475,
+        "roas_p10": 2.0068,
+        "roas_p50": 4.7487,
+        "roas_p90": 11.604,
+        "wape_pct": 33.56
+      },
+      "SHOPPING": {
+        "actual_revenue": 167193.61,
+        "p10_revenue": 65176.13,
+        "p50_revenue": 123469.88,
+        "p90_revenue": 180652.18,
+        "actual_spend": 17723.52,
+        "roas_actual": 9.4334,
+        "roas_p10": 3.6774,
+        "roas_p50": 6.9664,
+        "roas_p90": 10.1928,
+        "wape_pct": 26.15
+      },
+      "_total": {
+        "actual_revenue": 647031.23,
+        "p10_revenue": 216178.55,
+        "p50_revenue": 476998.03,
+        "p90_revenue": 979001.74,
+        "actual_spend": 101425.59,
+        "roas_actual": 6.3794,
+        "roas_p10": 2.1314,
+        "roas_p50": 4.7029,
+        "roas_p90": 9.6524,
+        "wape_pct": 26.28
+      }
+    },
+    "90d": {
+      "PERFORMANCE_MAX": {
+        "actual_revenue": 421764.17,
+        "p10_revenue": 148233.38,
+        "p50_revenue": 339117.63,
+        "p90_revenue": 728239.49,
+        "actual_spend": 88986.61,
+        "roas_actual": 4.7396,
+        "roas_p10": 1.6658,
+        "roas_p50": 3.8109,
+        "roas_p90": 8.1837,
+        "wape_pct": 19.6
+      },
+      "SEARCH": {
+        "actual_revenue": 256084.52,
+        "p10_revenue": 83438.25,
+        "p50_revenue": 186272.63,
+        "p90_revenue": 425962.54,
+        "actual_spend": 40480.08,
+        "roas_actual": 6.3262,
+        "roas_p10": 2.0612,
+        "roas_p50": 4.6016,
+        "roas_p90": 10.5228,
+        "wape_pct": 27.26
+      },
+      "SHOPPING": {
+        "actual_revenue": 262480.98,
+        "p10_revenue": 105496.18,
+        "p50_revenue": 199051.11,
+        "p90_revenue": 283281.61,
+        "actual_spend": 28280.64,
+        "roas_actual": 9.2813,
+        "roas_p10": 3.7303,
+        "roas_p50": 7.0384,
+        "roas_p90": 10.0168,
+        "wape_pct": 24.17
+      },
+      "_total": {
+        "actual_revenue": 940329.67,
+        "p10_revenue": 337167.81,
+        "p50_revenue": 724441.37,
+        "p90_revenue": 1437483.64,
+        "actual_spend": 157747.33,
+        "roas_actual": 5.961,
+        "roas_p10": 2.1374,
+        "roas_p50": 4.5924,
+        "roas_p90": 9.1126,
+        "wape_pct": 22.96
+      }
+    }
+  },
+  "meta": {
+    "30d": {
+      "Prospecting_Brand": {
+        "actual_revenue": 39302.47,
+        "p10_revenue": 7717.51,
+        "p50_revenue": 27043.12,
+        "p90_revenue": 100511.67,
+        "actual_spend": 5127.7,
+        "roas_actual": 7.6647,
+        "roas_p10": 1.5051,
+        "roas_p50": 5.2739,
+        "roas_p90": 19.6017,
+        "wape_pct": 31.19
+      },
+      "Remarketing_DPA": {
+        "actual_revenue": 2552.8,
+        "p10_revenue": 7717.51,
+        "p50_revenue": 2419.61,
+        "p90_revenue": 100511.67,
+        "actual_spend": 774.98,
+        "roas_actual": 3.294,
+        "roas_p10": 9.9583,
+        "roas_p50": 3.1222,
+        "roas_p90": 129.6958,
+        "wape_pct": 5.22
+      },
+      "_total": {
+        "actual_revenue": 41855.27,
+        "p10_revenue": 15435.02,
+        "p50_revenue": 29462.73,
+        "p90_revenue": 201023.34,
+        "actual_spend": 5902.68,
+        "roas_actual": 7.0909,
+        "roas_p10": 2.6149,
+        "roas_p50": 4.9914,
+        "roas_p90": 34.0563,
+        "wape_pct": 29.61
+      }
+    },
+    "60d": {
+      "Prospecting_Brand": {
+        "actual_revenue": 64938.95,
+        "p10_revenue": 12949.58,
+        "p50_revenue": 44754.07,
+        "p90_revenue": 181768.42,
+        "actual_spend": 8072.62,
+        "roas_actual": 8.0443,
+        "roas_p10": 1.6041,
+        "roas_p50": 5.5439,
+        "roas_p90": 22.5167,
+        "wape_pct": 31.08
+      },
+      "Remarketing_DPA": {
+        "actual_revenue": 9892.5,
+        "p10_revenue": 12949.58,
+        "p50_revenue": 6562.79,
+        "p90_revenue": 181768.42,
+        "actual_spend": 2080.06,
+        "roas_actual": 4.7559,
+        "roas_p10": 6.2256,
+        "roas_p50": 3.1551,
+        "roas_p90": 87.3861,
+        "wape_pct": 33.66
+      },
+      "_total": {
+        "actual_revenue": 74831.45,
+        "p10_revenue": 25899.16,
+        "p50_revenue": 51316.86,
+        "p90_revenue": 363536.84,
+        "actual_spend": 10152.68,
+        "roas_actual": 7.3706,
+        "roas_p10": 2.551,
+        "roas_p50": 5.0545,
+        "roas_p90": 35.807,
+        "wape_pct": 31.42
+      }
+    },
+    "90d": {
+      "Prospecting_Brand": {
+        "actual_revenue": 88421.21,
+        "p10_revenue": 19318.1,
+        "p50_revenue": 60458.59,
+        "p90_revenue": 294166.47,
+        "actual_spend": 13196.26,
+        "roas_actual": 6.7005,
+        "roas_p10": 1.4639,
+        "roas_p50": 4.5815,
+        "roas_p90": 22.2917,
+        "wape_pct": 31.62
+      },
+      "Remarketing_Brand": {
+        "actual_revenue": 1820.39,
+        "p10_revenue": 1192.46,
+        "p50_revenue": 434.49,
+        "p90_revenue": 19002.23,
+        "actual_spend": 523.09,
+        "roas_actual": 3.4801,
+        "roas_p10": 2.2796,
+        "roas_p50": 0.8306,
+        "roas_p90": 36.3269,
+        "wape_pct": 76.13
+      },
+      "Remarketing_DPA": {
+        "actual_revenue": 27987.94,
+        "p10_revenue": 19318.1,
+        "p50_revenue": 14612.92,
+        "p90_revenue": 294166.47,
+        "actual_spend": 4667.55,
+        "roas_actual": 5.9963,
+        "roas_p10": 4.1388,
+        "roas_p50": 3.1307,
+        "roas_p90": 63.0237,
+        "wape_pct": 47.79
+      },
+      "_total": {
+        "actual_revenue": 118229.54,
+        "p10_revenue": 39828.66,
+        "p50_revenue": 75506.0,
+        "p90_revenue": 607335.17,
+        "actual_spend": 18386.9,
+        "roas_actual": 6.4301,
+        "roas_p10": 2.1661,
+        "roas_p50": 4.1065,
+        "roas_p90": 33.0309,
+        "wape_pct": 36.14
+      }
+    }
+  },
+  "bing": {
+    "30d": {
+      "Audience": {
+        "actual_revenue": 0.0,
+        "p10_revenue": 0.0,
+        "p50_revenue": 0.0,
+        "p90_revenue": 8053.76,
+        "actual_spend": 68.44,
+        "roas_actual": 0.0,
+        "roas_p10": 0.0,
+        "roas_p50": 0.0,
+        "roas_p90": 117.6762,
+        "wape_pct": NaN
+      },
+      "PerformanceMax": {
+        "actual_revenue": 118.79,
+        "p10_revenue": 888.04,
+        "p50_revenue": 0.0,
+        "p90_revenue": 45619.54,
+        "actual_spend": 717.84,
+        "roas_actual": 0.1655,
+        "roas_p10": 1.2371,
+        "roas_p50": 0.0,
+        "roas_p90": 63.5511,
+        "wape_pct": 100.0
+      },
+      "Search": {
+        "actual_revenue": 187.06,
+        "p10_revenue": 888.04,
+        "p50_revenue": 0.0,
+        "p90_revenue": 45619.54,
+        "actual_spend": 55.58,
+        "roas_actual": 3.3656,
+        "roas_p10": 15.9777,
+        "roas_p50": 0.0,
+        "roas_p90": 820.7906,
+        "wape_pct": 100.0
+      },
+      "Shopping": {
+        "actual_revenue": 0.0,
+        "p10_revenue": 151.8,
+        "p50_revenue": 0.0,
+        "p90_revenue": 35715.33,
+        "actual_spend": 0.82,
+        "roas_actual": 0.0,
+        "roas_p10": 185.1236,
+        "roas_p50": 0.0,
+        "roas_p90": 43555.2815,
+        "wape_pct": NaN
+      },
+      "_total": {
+        "actual_revenue": 305.85,
+        "p10_revenue": 1927.88,
+        "p50_revenue": 0.0,
+        "p90_revenue": 135008.17,
+        "actual_spend": 842.68,
+        "roas_actual": 0.3629,
+        "roas_p10": 2.2878,
+        "roas_p50": 0.0,
+        "roas_p90": 160.2129,
+        "wape_pct": 100.0
+      }
+    },
+    "60d": {
+      "Audience": {
+        "actual_revenue": 0.0,
+        "p10_revenue": 0.0,
+        "p50_revenue": 0.0,
+        "p90_revenue": 8053.76,
+        "actual_spend": 68.44,
+        "roas_actual": 0.0,
+        "roas_p10": 0.0,
+        "roas_p50": 0.0,
+        "roas_p90": 117.6762,
+        "wape_pct": NaN
+      },
+      "PerformanceMax": {
+        "actual_revenue": 701.05,
+        "p10_revenue": 4268.45,
+        "p50_revenue": 0.0,
+        "p90_revenue": 90881.51,
+        "actual_spend": 2618.51,
+        "roas_actual": 0.2677,
+        "roas_p10": 1.6301,
+        "roas_p50": 0.0,
+        "roas_p90": 34.7073,
+        "wape_pct": 100.0
+      },
+      "Search": {
+        "actual_revenue": 3908.9,
+        "p10_revenue": 4268.45,
+        "p50_revenue": 495.72,
+        "p90_revenue": 90881.51,
+        "actual_spend": 2347.98,
+        "roas_actual": 1.6648,
+        "roas_p10": 1.8179,
+        "roas_p50": 0.2111,
+        "roas_p90": 38.7063,
+        "wape_pct": 87.32
+      },
+      "Shopping": {
+        "actual_revenue": 0.0,
+        "p10_revenue": 3532.21,
+        "p50_revenue": 0.0,
+        "p90_revenue": 80977.3,
+        "actual_spend": 11.11,
+        "roas_actual": 0.0,
+        "roas_p10": 317.9309,
+        "roas_p50": 0.0,
+        "roas_p90": 7288.6857,
+        "wape_pct": NaN
+      },
+      "_total": {
+        "actual_revenue": 4609.95,
+        "p10_revenue": 12069.11,
+        "p50_revenue": 495.72,
+        "p90_revenue": 270794.08,
+        "actual_spend": 5046.04,
+        "roas_actual": 0.9136,
+        "roas_p10": 2.3918,
+        "roas_p50": 0.0982,
+        "roas_p90": 53.6647,
+        "wape_pct": 89.25
+      }
+    },
+    "90d": {
+      "Audience": {
+        "actual_revenue": 0.0,
+        "p10_revenue": 0.0,
+        "p50_revenue": 0.0,
+        "p90_revenue": 8053.76,
+        "actual_spend": 68.44,
+        "roas_actual": 0.0,
+        "roas_p10": 0.0,
+        "roas_p50": 0.0,
+        "roas_p90": 117.6762,
+        "wape_pct": NaN
+      },
+      "PerformanceMax": {
+        "actual_revenue": 1556.4,
+        "p10_revenue": 6061.21,
+        "p50_revenue": 0.0,
+        "p90_revenue": 143162.83,
+        "actual_spend": 4150.66,
+        "roas_actual": 0.375,
+        "roas_p10": 1.4603,
+        "roas_p50": 0.0,
+        "roas_p90": 34.4916,
+        "wape_pct": 100.0
+      },
+      "Search": {
+        "actual_revenue": 8692.62,
+        "p10_revenue": 6061.21,
+        "p50_revenue": 1285.69,
+        "p90_revenue": 143162.83,
+        "actual_spend": 4505.52,
+        "roas_actual": 1.9293,
+        "roas_p10": 1.3453,
+        "roas_p50": 0.2854,
+        "roas_p90": 31.775,
+        "wape_pct": 85.21
+      },
+      "Shopping": {
+        "actual_revenue": 465.57,
+        "p10_revenue": 5324.97,
+        "p50_revenue": 0.0,
+        "p90_revenue": 133258.61,
+        "actual_spend": 25.63,
+        "roas_actual": 18.165,
+        "roas_p10": 207.7631,
+        "roas_p50": 0.0,
+        "roas_p90": 5199.3216,
+        "wape_pct": 100.0
+      },
+      "_total": {
+        "actual_revenue": 10714.59,
+        "p10_revenue": 17447.39,
+        "p50_revenue": 1285.69,
+        "p90_revenue": 427638.03,
+        "actual_spend": 8750.25,
+        "roas_actual": 1.2245,
+        "roas_p10": 1.9939,
+        "roas_p50": 0.1469,
+        "roas_p90": 48.8715,
+        "wape_pct": 88.0
+      }
+    }
+  }
+}

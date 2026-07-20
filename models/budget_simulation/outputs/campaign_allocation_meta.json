@@ -1,0 +1,103 @@
+{
+  "channel": "meta",
+  "horizon_days": 90,
+  "opt_spend_meta": 12825.0,
+  "success": true,
+  "message": "Optimization terminated successfully",
+  "current_total_spend": 19947.0,
+  "opt_total_spend": 12825.0,
+  "current_total_rev": 209378.0,
+  "opt_total_rev": 172961.0,
+  "revenue_lift": -36417.0,
+  "revenue_lift_pct": -17.39,
+  "current_roas": 10.497,
+  "opt_roas": 13.486,
+  "marginal_spread_interior": 0.0,
+  "n_interior": 1,
+  "lb_mult": 0.2,
+  "ub_mult": 4.0,
+  "r2_min_threshold": 0.4,
+  "campaign_allocations": [
+    {
+      "campaign_type": "Prospecting_Brand",
+      "curve_form": "linear",
+      "method": "linear",
+      "K": null,
+      "elasticity_1x": 1.0,
+      "r2": 0.9234,
+      "roas_1x": 13.8204,
+      "current_spend": 13531.0,
+      "opt_spend": 11542.0,
+      "delta_spend": -1989.0,
+      "delta_pct": -14.7,
+      "current_rev": 187004.0,
+      "opt_rev": 159513.0,
+      "opt_roas": 13.82,
+      "marginal_roi": 13.8204,
+      "bound_pinned": "",
+      "n_active_days_full": 557,
+      "total_test_spend": 13196.0
+    },
+    {
+      "campaign_type": "Remarketing_Brand",
+      "curve_form": "hill_s1",
+      "method": "hill_s1",
+      "K": 393.41,
+      "elasticity_1x": 0.1353,
+      "r2": 0.9401,
+      "roas_1x": 5.79,
+      "current_spend": 2513.0,
+      "opt_spend": 503.0,
+      "delta_spend": -2011.0,
+      "delta_pct": -80.0,
+      "current_rev": 14552.0,
+      "opt_rev": 9441.0,
+      "opt_roas": 18.782,
+      "marginal_roi": 8.246,
+      "bound_pinned": "lower",
+      "n_active_days_full": 437,
+      "total_test_spend": 523.0
+    },
+    {
+      "campaign_type": "Remarketing_DPA",
+      "curve_form": "hill_s1",
+      "method": "hill_s1",
+      "K": 1218.42,
+      "elasticity_1x": 0.2379,
+      "r2": 0.9947,
+      "roas_1x": 2.0044,
+      "current_spend": 3902.0,
+      "opt_spend": 780.0,
+      "delta_spend": -3122.0,
+      "delta_pct": -80.0,
+      "current_rev": 7822.0,
+      "opt_rev": 4008.0,
+      "opt_roas": 5.135,
+      "marginal_roi": 3.1299,
+      "bound_pinned": "lower",
+      "n_active_days_full": 545,
+      "total_test_spend": 4668.0
+    }
+  ],
+  "skipped_campaign_types": [
+    {
+      "campaign_type": "Generic",
+      "reason": "only 13 active days (need >= 20)"
+    },
+    {
+      "campaign_type": "Generic_Brand",
+      "reason": "total test spend Rs0 < Rs500",
+      "fixed_spend": 0.0
+    },
+    {
+      "campaign_type": "Prospecting_Adv_Plus",
+      "reason": "only 13 active days (need >= 20)"
+    },
+    {
+      "campaign_type": "Prospecting_DPA",
+      "reason": "total test spend Rs0 < Rs500",
+      "fixed_spend": 0.0
+    }
+  ],
+  "identification_note": "Hill curves fitted to raw observational data. Seasonal demand correlates with spend across all campaign types simultaneously, so the seasonal bias cancels in the ratio of marginal revenues. Relative elasticities across campaign types are the defensible output; absolute revenue lift estimates carry endogeneity uncertainty."
+}

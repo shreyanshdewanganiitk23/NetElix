@@ -1,0 +1,13 @@
+{
+  "best_val_logloss": 0.13878943611296915,
+  "params": {
+    "eta": 0.19216110624785424,
+    "max_depth": 4,
+    "min_child_weight": 23,
+    "subsample": 0.6803322926818923,
+    "colsample_bytree": 0.6216069677395366,
+    "alpha": 0.0808946457060587,
+    "lambda": 0.010849431086794741
+  },
+  "n_trials": 40
+}

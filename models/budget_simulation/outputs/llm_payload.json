@@ -1,0 +1,116 @@
+{
+  "scenario": "max_response",
+  "horizon": "90d",
+  "total_current_spend": 184772.0,
+  "total_opt_spend": 184772.0,
+  "total_current_rev": 1021078.0,
+  "total_opt_rev_p50": 1042146.0,
+  "revenue_lift_pct": 2.06,
+  "current_roas": 5.526,
+  "opt_roas_p50": 5.64,
+  "blended_roas_band": {
+    "p10": 5.019,
+    "p50": 5.64,
+    "p90": 6.437
+  },
+  "total_rev_band": {
+    "p10": 927446.0,
+    "p50": 1042143.0,
+    "p90": 1189285.0
+  },
+  "rel_band_total": 0.251,
+  "extrapolated_channels": [],
+  "marginal_spread_interior": 0.0032,
+  "equimarginal_verified": true,
+  "channels": [
+    {
+      "channel": "google",
+      "curve_method": "fitted",
+      "curve_form": "hill_s1",
+      "concavity": "confirmed",
+      "elasticity_at_1x": 0.8303,
+      "half_sat_spend_K": 772064.0,
+      "obs_spend_range": [
+        78874.0,
+        315495.0
+      ],
+      "current_spend": 157747.0,
+      "opt_spend": 167572.0,
+      "delta_pct": 6.2,
+      "opt_rev_p50": 970754.0,
+      "opt_roas": 5.793,
+      "marginal_roi": 4.7599,
+      "bound_pinned": "",
+      "rev_band_p10": 864163.0,
+      "rev_band_p90": 1107340.0,
+      "rel_band": 0.251,
+      "extrapolation_flag": false,
+      "confidence": "high",
+      "key_facts": [
+        "At current spend, a 1% increase in Google spend yields ~0.83% more revenue (elasticity=0.830); spend is 17% into saturation.",
+        "Google's curve is data-identified (R\u00b2=0.999); saturation shape confirmed in the sweep.",
+        "Optimal: increase Google by 6.2% to equalize marginal ROI across channels (mROI=4.760 \u2248 blended shadow price).",
+        "Revenue uncertainty band: [864,163, 1,107,340] (25% relative). Narrow \u2014 high confidence."
+      ]
+    },
+    {
+      "channel": "meta",
+      "curve_method": "pooled",
+      "curve_form": "hill_s1",
+      "concavity": "assumed",
+      "elasticity_at_1x": 0.8303,
+      "half_sat_spend_K": 89449.0,
+      "obs_spend_range": [
+        9138.0,
+        36552.0
+      ],
+      "current_spend": 18276.0,
+      "opt_spend": 12825.0,
+      "delta_pct": -29.8,
+      "opt_rev_p50": 69847.0,
+      "opt_roas": 5.446,
+      "marginal_roi": 4.7631,
+      "bound_pinned": "",
+      "rev_band_p10": 61739.0,
+      "rev_band_p90": 80401.0,
+      "rel_band": 0.267,
+      "extrapolation_flag": false,
+      "confidence": "medium",
+      "key_facts": [
+        "At current spend, a 1% increase in Meta spend yields ~0.83% more revenue (elasticity=0.830); spend is 17% into saturation.",
+        "Meta's saturation curve is BORROWED from Google (sparse data; free-fit R\u00b2=0.75 < threshold). Shape is an informed prior, not observed in Meta's data \u2014 treat this allocation as directional, not precise.",
+        "Optimal: decrease Meta by 29.8% to equalize marginal ROI across channels (mROI=4.763 \u2248 blended shadow price).",
+        "Revenue uncertainty band: [61,739, 80,401] (27% relative). Narrow \u2014 high confidence."
+      ]
+    },
+    {
+      "channel": "bing",
+      "curve_method": "linear_capped",
+      "curve_form": "linear",
+      "concavity": "linear",
+      "elasticity_at_1x": 1.0,
+      "half_sat_spend_K": null,
+      "obs_spend_range": [
+        4375.0,
+        17499.0
+      ],
+      "current_spend": 8749.0,
+      "opt_spend": 4374.0,
+      "delta_pct": -50.0,
+      "opt_rev_p50": 1545.0,
+      "opt_roas": 0.353,
+      "marginal_roi": 0.3531,
+      "bound_pinned": "lower",
+      "rev_band_p10": 1544.0,
+      "rev_band_p90": 1544.0,
+      "rel_band": 0.0,
+      "extrapolation_flag": false,
+      "confidence": "high",
+      "key_facts": [
+        "Bing shows no diminishing returns in the sim (linear ROAS\u22480.35); this is a model limitation \u2014 Bing is treated as constant-ROAS.",
+        "Bing is cut to its minimum (\u221250%). Its marginal ROI (0.35) is below the shadow price \u2014 budget is better deployed elsewhere.",
+        "Revenue uncertainty band: [1,544, 1,544] (0% relative). Narrow \u2014 high confidence."
+      ]
+    }
+  ]
+}

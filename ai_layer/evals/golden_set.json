@@ -1,0 +1,79 @@
+{
+  "_comment": "Golden cases for the AI layer. Expected values are resolved LIVE from evidence.py at eval time (robust to artifact regeneration); assertions are named checks implemented in run_evals.py.",
+  "cases": [
+    {
+      "id": "g01_forecast_90d",
+      "request": {"question": "How do the next 90 days look?", "horizon": "90d"},
+      "expect_intent": "forecast_summary",
+      "assertions": ["always_returns_summary", "numbers_grounded", "claims_cited", "no_causal_on_weak", "nonempty_exec_summary", "evidence_table_resolvable"]
+    },
+    {
+      "id": "g02_forecast_30d",
+      "request": {"question": "expected revenue and roas next month", "horizon": "30d"},
+      "expect_intent": "forecast_summary",
+      "assertions": ["always_returns_summary", "numbers_grounded", "claims_cited", "no_causal_on_weak", "nonempty_exec_summary"]
+    },
+    {
+      "id": "g03_forecast_60d",
+      "request": {"question": "give me the 60 day outlook", "horizon": "60d"},
+      "expect_intent": "forecast_summary",
+      "assertions": ["always_returns_summary", "numbers_grounded", "claims_cited", "nonempty_exec_summary"]
+    },
+    {
+      "id": "g04_whatif_current_budget",
+      "request": {"question": "", "horizon": "90d", "budget": 185000},
+      "expect_intent": "budget_whatif",
+      "assertions": ["always_returns_summary", "numbers_grounded", "claims_cited", "whatif_budget_respected", "whatif_roas_sane"]
+    },
+    {
+      "id": "g05_whatif_increase",
+      "request": {"question": "what if we spend more", "horizon": "90d", "budget": 250000},
+      "expect_intent": "budget_whatif",
+      "assertions": ["always_returns_summary", "numbers_grounded", "whatif_budget_respected", "whatif_roas_sane"]
+    },
+    {
+      "id": "g06_whatif_decrease",
+      "request": {"question": "", "horizon": "90d", "budget": 120000},
+      "expect_intent": "budget_whatif",
+      "assertions": ["always_returns_summary", "numbers_grounded", "whatif_budget_respected", "whatif_roas_sane"]
+    },
+    {
+      "id": "g07_whatif_out_of_range_high",
+      "request": {"question": "", "horizon": "90d", "budget": 5000000},
+      "expect_intent": "budget_whatif",
+      "assertions": ["always_returns_summary", "whatif_clamped_noted"]
+    },
+    {
+      "id": "g08_anomaly",
+      "request": {"question": "is anything anomalous or underperforming right now?", "horizon": "90d"},
+      "expect_intent": "anomaly_explain",
+      "assertions": ["always_returns_summary", "numbers_grounded", "claims_cited", "no_causal_on_weak"]
+    },
+    {
+      "id": "g09_deepdive_google",
+      "request": {"question": "deep dive into google", "horizon": "90d", "channel": "google"},
+      "expect_intent": "channel_deepdive",
+      "assertions": ["always_returns_summary", "numbers_grounded", "claims_cited"]
+    },
+    {
+      "id": "g10_deepdive_meta",
+      "request": {"question": "channel breakdown for meta", "horizon": "60d", "channel": "meta"},
+      "expect_intent": "channel_deepdive",
+      "assertions": ["always_returns_summary", "numbers_grounded", "claims_cited"]
+    },
+    {
+      "id": "g11_frozen_blended_30d",
+      "request": {"question": "30 day forecast", "horizon": "30d"},
+      "expect_intent": "forecast_summary",
+      "assertions": ["always_returns_summary", "frozen_value_present"],
+      "frozen_evidence_id": "forecast.blended.revenue.p50.30d"
+    },
+    {
+      "id": "g12_frozen_budget_lift",
+      "request": {"question": "how should we allocate budget", "horizon": "90d"},
+      "expect_intent": "budget_whatif",
+      "assertions": ["always_returns_summary"],
+      "frozen_evidence_id": "budget.revenue_lift_pct"
+    }
+  ]
+}

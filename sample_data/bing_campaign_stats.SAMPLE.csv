@@ -1,0 +1,16 @@
+,CampaignId,TimePeriod,Revenue,Spend,Clicks,Impressions,Conversions,CampaignType,DailyBudget,CampaignName
+0,566560838,2024-05-25,0.0,4.7,22,140,0.0,Search,10.0,Search_TM_Campaign_02
+1,566560838,2024-05-26,0.0,4.300000000000001,14,120,0.0,Search,10.0,Search_TM_Campaign_02
+2,566560838,2024-05-27,0.0,4.41,18,149,0.0,Search,10.0,Search_TM_Campaign_02
+3,566560838,2024-05-28,0.0,2.61,8,135,0.0,Search,10.0,Search_TM_Campaign_02
+4,566560838,2024-05-29,0.0,2.56,10,145,0.0,Search,10.0,Search_TM_Campaign_02
+5,566560838,2024-05-30,0.0,2.6,10,203,0.0,Search,10.0,Search_TM_Campaign_02
+6,566560838,2024-05-31,0.0,6.85,18,410,0.0,Search,10.0,Search_TM_Campaign_02
+7,566560838,2024-06-01,0.0,29.68,61,1808,0.0,Search,10.0,Search_TM_Campaign_02
+8,566560838,2024-06-02,0.0,25.58,59,2141,0.0,Search,10.0,Search_TM_Campaign_02
+9,566560838,2024-06-03,0.0,54.42,111,4898,0.0,Search,10.0,Search_TM_Campaign_02
+10,566560838,2024-06-04,0.0,79.26,149,5952,0.0,Search,10.0,Search_TM_Campaign_02
+11,566560838,2024-06-05,0.0,85.44,175,7202,0.0,Search,10.0,Search_TM_Campaign_02
+12,566560838,2024-06-06,0.0,96.07,188,7704,0.0,Search,10.0,Search_TM_Campaign_02
+13,566560838,2024-06-07,0.0,110.47000000000001,212,7637,0.0,Search,10.0,Search_TM_Campaign_02
+14,566560838,2024-06-08,0.0,102.34,208,7109,0.0,Search,10.0,Search_TM_Campaign_02
